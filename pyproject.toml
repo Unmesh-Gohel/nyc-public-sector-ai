@@ -6,5 +6,6 @@ requires-python = ">=3.10"
 dependencies = ["anthropic"]
 [project.optional-dependencies]
 dev = ["pytest"]
+notebooks = ["jupyter", "pandas", "matplotlib"]
 [tool.pytest.ini_options]
 pythonpath = ["."]

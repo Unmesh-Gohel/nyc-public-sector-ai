@@ -31,3 +31,24 @@ pip install -e .[dev]
 ant auth login     # or set ANTHROPIC_API_KEY, only needed for nycps.ai
 python run_all.py && pytest
 ```
+
+## Notebooks
+
+One Jupyter notebook per project in [`notebooks/`](notebooks/). Each one explains the datasets (with links), the Python packages, the AI tools and prompts, and the method, then runs the code with saved outputs and charts. They run offline with no API key. Set `LIVE = True` to re-query NYC Open Data, or `USE_AI = True` to call Claude.
+
+| # | Notebook |
+|---|---|
+| 01 | [311 Service Gap Finder](notebooks/01_311_service_gap_finder.ipynb) |
+| 02 | [Heat Season Tenant Watch](notebooks/02_heat_season_tenant_watch.ipynb) |
+| 03 | [Permit Wait Tracker](notebooks/03_permit_wait_tracker.ipynb) |
+| 04 | [City Contract Explainer](notebooks/04_city_contract_explainer.ipynb) |
+| 05 | [Restaurant Inspection Prioritizer](notebooks/05_restaurant_inspection_prioritizer.ipynb) |
+| 06 | [Consumer Complaint Spike Finder](notebooks/06_consumer_complaint_spike_finder.ipynb) |
+| 07 | [Small Business Pulse](notebooks/07_small_business_pulse.ipynb) |
+| 08 | [Precinct Gap Finder](notebooks/08_precinct_gap_finder.ipynb) (code in its own repo, `nyc-precinct-gap-finder`; set `PGF_PATH` or clone it next to this repo) |
+| 09 | [FDNY Gap Finder](notebooks/09_fdny_gap_finder.ipynb) (code in its own repo, `nyc-fdny-gap-finder`; set `FGF_PATH` or clone it next to this repo) |
+
+```
+pip install -e .[dev,notebooks]
+cd notebooks && jupyter lab
+```
