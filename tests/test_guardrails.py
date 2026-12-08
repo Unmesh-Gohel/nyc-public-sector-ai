@@ -9,5 +9,5 @@ def test_numbers_must_come_from_facts():
 
 
 def test_pii_removed():
-    s = scrub_pii("Call Jane at (212) 306-4531 or jane@agency.nyc.gov")
-    assert "306-4531" not in s and "@" not in s
+    s = scrub_pii("Call Jane at (212) 555-0142 or jane@example.org")
+    assert "555-0142" not in s and "@" not in s
