@@ -1,0 +1,272 @@
+[
+[
+"HPD",
+"HPD inspected; conditions did not violate housing laws; closed.",
+12649,
+"No violation found"
+],
+[
+"HPD",
+"HPD inspected; violations issued; owner given time to correct.",
+11732,
+"Violation issued"
+],
+[
+"HPD",
+"HPD attempted inspection but could not complete it; file again if condition exists.",
+10176,
+"Could not get access"
+],
+[
+"HPD",
+"Conditions still open; HPD notified owner; tenant should give owner access.",
+9983,
+"Still in progress"
+],
+[
+"DOT",
+"Status available on DOT website (Learn More link).",
+6379,
+"No outcome given"
+],
+[
+"HPD",
+"Inspector could not gain access; left card and letter; no response; closed.",
+6365,
+"Could not get access"
+],
+[
+"HPD",
+"Duplicate of a building-wide condition already reported; original still open.",
+6183,
+"Duplicate"
+],
+[
+"DSNY",
+"Sanitation investigated and found no condition at the location.",
+4973,
+"No violation found"
+],
+[
+"HPD",
+"Occupant confirmed heat and hot water restored; closed.",
+4546,
+"Fixed"
+],
+[
+"DEP",
+"Duplicate of a previously filed complaint; original being addressed.",
+3944,
+"Duplicate"
+],
+[
+"HPD",
+"Could not gain access to apartment or building for heat inspection; closed.",
+3850,
+"Could not get access"
+],
+[
+"HPD",
+"Heat not required: outside temperature above 55F; no violation.",
+3784,
+"No violation found"
+],
+[
+"DEP",
+"No violation of Air or Noise Code observed at time of inspection.",
+3683,
+"No violation found"
+],
+[
+"DOB",
+"Investigated; no further action necessary.",
+3117,
+"No violation found"
+],
+[
+"DSNY",
+"Sanitation cleaned the location.",
+3067,
+"Fixed"
+],
+[
+"HPD",
+"Person at phone number said condition was corrected; closed.",
+2999,
+"Fixed"
+],
+[
+"DPR",
+"(blank)",
+2690,
+"No outcome given"
+],
+[
+"DSNY",
+"N/A",
+2508,
+"No outcome given"
+],
+[
+"HPD",
+"Inspected; no violations issued; closed.",
+2364,
+"No violation found"
+],
+[
+"DSNY",
+"Sanitation collected the requested items.",
+2104,
+"Fixed"
+],
+[
+"DSNY",
+"Investigated and found no violation at the location.",
+2071,
+"No violation found"
+],
+[
+"DSNY",
+"Investigated and issued a Notice of Violation.",
+1869,
+"Violation issued"
+],
+[
+"HPD",
+"Conducted or attempted inspection; see HPDONLINE for results.",
+1846,
+"No outcome given"
+],
+[
+"DOB",
+"Request submitted to DOB; check back later.",
+1711,
+"Still in progress"
+],
+[
+"DOT",
+"Inspected and repaired the problem.",
+1593,
+"Fixed"
+],
+[
+"DOT",
+"Inspected the condition; see Notes to Customer.",
+1451,
+"No outcome given"
+],
+[
+"DOT",
+"Status available on DOT website (Learn More link), second wording.",
+1446,
+"No outcome given"
+],
+[
+"DEP",
+"Mailed the free lead test kit requested.",
+1401,
+"Fixed"
+],
+[
+"DEP",
+"Inspected but could not find the problem reported.",
+1374,
+"No violation found"
+],
+[
+"DOT",
+"Condition meets standards and/or there is a valid permit.",
+1339,
+"No violation found"
+],
+[
+"DOT",
+"Inspected; asked DEP to address it; re-inspect in 60 days.",
+1304,
+"Referred to another agency"
+],
+[
+"HPD",
+"Contacted a tenant and verified conditions corrected; closed.",
+1213,
+"Fixed"
+],
+[
+"DPR",
+"Parks reviewed and will visit; tree work prioritized by risk.",
+1187,
+"Still in progress"
+],
+[
+"DEP",
+"Researched and determined it could be closed.",
+1149,
+"No outcome given"
+],
+[
+"DPR",
+"Parks inspected; no work necessary at this time.",
+1129,
+"No violation found"
+],
+[
+"DOB",
+"Reviewed and closed; call 311 again if problem exists.",
+1091,
+"No outcome given"
+],
+[
+"DPR",
+"Parks completed the work order and corrected the problem.",
+1066,
+"Fixed"
+],
+[
+"DOT",
+"Inspected and did not find the reported problem.",
+1001,
+"No violation found"
+],
+[
+"DSNY",
+"(blank)",
+921,
+"No outcome given"
+],
+[
+"DOB",
+"Investigated and issued an OATH summons.",
+921,
+"Violation issued"
+],
+[
+"DSNY",
+"Sanitation removed the items.",
+878,
+"Fixed"
+],
+[
+"DOT",
+"(blank)",
+871,
+"No outcome given"
+],
+[
+"DOT",
+"Completed the request or corrected the condition.",
+806,
+"Fixed"
+],
+[
+"HPD",
+"Inspected; violations were previously issued for these conditions.",
+768,
+"Violation issued"
+],
+[
+"DOB",
+"Attempted to investigate twice but could not gain access.",
+764,
+"Could not get access"
+]
+]
