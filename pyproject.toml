@@ -1,7 +1,7 @@
 [project]
 name = "nyc-public-sector-ai"
 version = "0.1.0"
-description = "Seven NYC Open Data projects with careful, checked AI. A portfolio by Unmesh Gohel."
+description = "Eight NYC Open Data projects with careful, checked AI. A portfolio by Unmesh Gohel."
 requires-python = ">=3.10"
 dependencies = ["anthropic"]
 [project.optional-dependencies]
@@ -9,3 +9,7 @@ dev = ["pytest"]
 notebooks = ["jupyter", "pandas", "matplotlib"]
 [tool.pytest.ini_options]
 pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = ["nycps"]
