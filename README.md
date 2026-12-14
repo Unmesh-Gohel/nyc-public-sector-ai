@@ -1,6 +1,6 @@
 # NYC Public Sector AI Portfolio
 
-Seven projects built on NYC Open Data, by Unmesh Gohel. Each one asks a real question a city agency cares about, answers it with public data, and shows where AI can save staff time or help residents, with clear guardrails.
+Eight projects built on NYC Open Data, by Unmesh Gohel. Each one asks a real question a city agency cares about, answers it with public data, and shows where AI can save staff time or help residents, with clear guardrails.
 
 | Project | What it does | Live |
 |---|---|---|
@@ -11,12 +11,14 @@ Seven projects built on NYC Open Data, by Unmesh Gohel. Each one asks a real que
 | [Restaurant Inspection Prioritizer](projects/restaurant-inspection-prioritizer) | Shows where C grades cluster and proposes an open scoring rule to inspect the riskiest kitchens first. | [Dashboard](https://claude.ai/artifact/VJNQBYmngBizBqdpjjPVg7) |
 | [Consumer Complaint Spike Finder](projects/consumer-complaint-spike-finder) | Flags business types whose share of consumer complaints suddenly jumps, and explains why. | [Dashboard](https://claude.ai/artifact/RLE6cVoCipQUSKg2zvU5SX) |
 | [Small Business Pulse](projects/small-business-pulse) | Tracks new business licenses as a monthly pulse, and separates real growth from new rules. | [Dashboard](https://claude.ai/artifact/JrDyBPwwnKjDND6FQuex1Y) |
+| [Precinct Gap Finder](projects/precinct-gap-finder) | Ranks all 77 NYPD precincts on where 311 service is slower, closes without a fix, or is growing faster than the city. | Run `pgf demo` |
 
 ## How it is built
 - `projects/<name>/` holds the saved query results (`inputs.json` and friends), a `build.py`, and the `out/` files each dashboard reads. Each output file carries the code that made it.
 - `nycps/soql.py` is a small NYC Open Data client. It retries, and can query one borough at a time, because big city queries can time out.
 - `nycps/ai.py` drafts plain-English text with Claude (`claude-opus-5-5`). `nycps/guardrails.py` checks it.
 - `run_all.py` rebuilds everything. `pytest` runs the tests.
+- `projects/precinct-gap-finder/` is a full Python package (`pgf`). Run it with `pip install -e projects/precinct-gap-finder[dev]`, then `pgf demo` or `pytest projects/precinct-gap-finder`.
 
 ## Responsible AI, in every project
 1. **Numbers are checked.** Any number in AI text must appear in the source data, or the text is thrown out and the original is shown.
@@ -45,7 +47,7 @@ One Jupyter notebook per project in [`notebooks/`](notebooks/). Each one explain
 | 05 | [Restaurant Inspection Prioritizer](notebooks/05_restaurant_inspection_prioritizer.ipynb) |
 | 06 | [Consumer Complaint Spike Finder](notebooks/06_consumer_complaint_spike_finder.ipynb) |
 | 07 | [Small Business Pulse](notebooks/07_small_business_pulse.ipynb) |
-| 08 | [Precinct Gap Finder](notebooks/08_precinct_gap_finder.ipynb) (code in its own repo, `nyc-precinct-gap-finder`; set `PGF_PATH` or clone it next to this repo) |
+| 08 | [Precinct Gap Finder](notebooks/08_precinct_gap_finder.ipynb) (code in [`projects/precinct-gap-finder`](projects/precinct-gap-finder)) |
 | 09 | [FDNY Gap Finder](notebooks/09_fdny_gap_finder.ipynb) (code in its own repo, `nyc-fdny-gap-finder`; set `FGF_PATH` or clone it next to this repo) |
 
 ```
