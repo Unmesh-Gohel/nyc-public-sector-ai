@@ -52,3 +52,9 @@ One Jupyter notebook per project in [`notebooks/`](notebooks/). Each one explain
 pip install -e .[dev,notebooks]
 cd notebooks && jupyter lab
 ```
+
+
+---
+
+**Built by [Unmesh Gohel](https://www.linkedin.com/in/unmesh-gohel-496044a0), founder of [Versatile AI](https://www.versatileaisolutions.com).**
+I build AI automation systems for growing businesses. Want something like this for your team? [Book a call](https://www.versatileaisolutions.com).
