@@ -1,0 +1,82 @@
+{
+ "rows": [
+  {
+   "projectcode": "SR-20261214-42705",
+   "street": "Matthews Avenue",
+   "borough": "Bronx",
+   "blocks": 1,
+   "dot_codes": "Does not qualify; Radar speeds BELOW criteria of 30.0 mph at 85%",
+   "reasons": "Most drivers already go under 30 mph",
+   "status": "Ready to send",
+   "letter": "About your speed hump request SR-20261214-42705 for Matthews Avenue, Bronx.\nDOT studied 1 block. The answer is no. Here is why.\nMatthews Avenue, Adee Avenue to Burke Avenue: We measured car speeds on this block with radar. 85 out of 100 drivers were going slower than 30 mph. DOT adds a speed hump only where 85 out of 100 drivers go 30 mph or faster, so this block did not qualify.\nWhat you can do: If speeding gets worse, or there is a new crash, you can ask again through 311. Your Community Board can also ask DOT for a new study.",
+   "held": ""
+  },
+  {
+   "projectcode": "SR-20261019-42427",
+   "street": "150 Street",
+   "borough": "Queens",
+   "blocks": 6,
+   "dot_codes": "Speed Cushion denied for not being 1000' clear of a speed camera | Speed Reducer (Hump or Cushion) denied for not being 1000' clear of speed camera",
+   "reasons": "A speed camera is already nearby",
+   "status": "Ready to send",
+   "letter": "About your speed hump request SR-20261019-42427 for 150 Street, Queens.\nDOT studied 6 blocks. The answer is no. Here is why.\n150 Street, 24 Road to 25 Avenue; 25 Avenue to 25 Drive; 25 Drive to 26 Avenue; 26 Avenue to 27 Avenue; 27 Avenue to 28 Avenue; 28 Avenue to 29 Avenue: There is a speed camera on this stretch of street. DOT does not put a speed hump or cushion within 1,000 feet of a speed camera on the same street.\nWhat you can do: The camera already tickets drivers who speed here. If you see a problem the camera does not cover, you can tell 311.",
+   "held": ""
+  },
+  {
+   "projectcode": "SR-20261104-42531",
+   "street": "140 Avenue",
+   "borough": "Queens",
+   "blocks": 5,
+   "dot_codes": "street too short",
+   "reasons": "The block is too short",
+   "status": "Ready to send",
+   "letter": "About your speed hump request SR-20261104-42531 for 140 Avenue, Queens.\nDOT studied 5 blocks. The answer is no. Here is why.\n140 Avenue, 183 Street to Bedell Street; Southgate Street to Southgate Plaza; 182 Street to 182 Street; Edgewood Avenue to LIRR Atlantic Line; Southgate Plaza to Coombs Street: The block is too short. A speed hump must sit at least 70 feet from the corner, and up to 150 feet from a traffic light or stop sign. On this block there is no spot that meets those rules.\nWhat you can do: No new study is needed for this block. If a longer block nearby has speeding, you can ask for that block.",
+   "held": ""
+  },
+  {
+   "projectcode": "SR-20260915-42227",
+   "street": "99 Street",
+   "borough": "Queens",
+   "blocks": 1,
+   "dot_codes": "Speed Cushion Denied Due To Failure By KSI.",
+   "reasons": "Bus or truck route without enough serious crashes",
+   "status": "Ready to send",
+   "letter": "About your speed hump request SR-20260915-42227 for 99 Street, Queens.\nDOT studied 1 block. The answer is no. Here is why.\n99 Street, 160 Avenue to 161 Avenue: This street is a bus or truck route, so it can only get a speed cushion, not a full hump. A speed cushion needs at least 5 people killed or seriously hurt per mile of street over the last 5 years. This block had fewer than that.\nWhat you can do: You can ask your Community Board to request other safety changes from DOT, like better signs or signal timing.",
+   "held": ""
+  },
+  {
+   "projectcode": "SR-20260824-42062",
+   "street": "Saratoga Avenue",
+   "borough": "Brooklyn",
+   "blocks": 1,
+   "dot_codes": "multi-lane roadway",
+   "reasons": "Street has more than one lane each way",
+   "status": "Ready to send",
+   "letter": "About your speed hump request SR-20260824-42062 for Saratoga Avenue, Brooklyn.\nDOT studied 1 block. The answer is no. Here is why.\nSaratoga Avenue, Pacific Street to Dean Street: This street has more than one moving lane in a direction. Speed humps can only go on streets with one moving lane each way.\nWhat you can do: You can ask your Community Board to request other safety changes from DOT for wide streets.",
+   "held": ""
+  },
+  {
+   "projectcode": "SR-20260925-42295",
+   "street": "91 Avenue",
+   "borough": "Queens",
+   "blocks": 5,
+   "dot_codes": "Block is outside requested study parameter limits. | Speed Hump has already been installed at the location. | other",
+   "reasons": "There is already a speed hump here | No clear reason recorded | Block was outside the request",
+   "status": "Hold: staff must add a reason",
+   "letter": "About your speed hump request SR-20260925-42295 for 91 Avenue, Queens.\nDOT studied 5 blocks. The answer is no. Here is why.\n91 Avenue, 79 Street to 80 Street: This block already has a speed hump or speed cushion.\nWhat you can do: If it is damaged or worn down, you can ask 311 to have it repaired.\n91 Avenue, 84 Street to 85 Street: This block is outside the stretch of street named in the request, so DOT did not study it.\nWhat you can do: If you want this block studied, send a new request through 311 that names this exact block.",
+   "held": "No plain reply can be written because DOT did not record a clear reason. Staff must add one before the resident hears back."
+  }
+ ],
+ "meta": [
+  {
+   "label": "build.py",
+   "value": "\"\"\"Speed Hump Request Explainer: what DOT decides on resident speed hump requests, and why, in plain words.\n\nUnit = one request (distinct projectcode). One request can cover many blocks, and SRTS keeps one row per block,\nso block counts (5,482 rows) are higher than request counts (2,994). Window: requests made Jan 1, 2025 to Dec 13, 2026.\nInputs are saved SoQL results from SRTS (9n6h-pt9g), see inputs.json. Runs offline.\n\"\"\"\nimport json, pathlib, sys\nH = pathlib.Path(__file__).parent\nsys.path[:0] = [str(H), str(H.parent)]\nfrom common import NAMES, BORO\nimport explainer\n\nI = json.loads((H / \"inputs.json\").read_text())\nS = json.loads((H / \"samples.json\").read_text())\nSRC = (H / \"build.py\").read_text()\nmeta = [{\"label\": \"build.py\", \"value\": SRC, \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": f\"{I['dataset_name']} ({I['dataset']}), requests made {I['window']['from']} to {I['window']['to']}, pulled {I['pulled']}.\"}]\ngroup_of = {s: g for g, l in I[\"groups\"].items() for s in l}\npct = lambda a, b: None if not b else round(a / b * 100, 1)\nout = lambda name, rows: (H / \"out\" / name).write_text(json.dumps({\"rows\": rows, \"meta\": meta}, indent=1))\n\n# 1. Outcomes\ntot = I[\"totals\"][\"requests\"]\noc = {g: sum(I[\"status\"][s] for s in l) for g, l in I[\"groups\"].items()}\nassert sum(oc.values()) == tot\ndecided = oc[\"No\"] + oc[\"Yes\"]\nout(\"outcomes.json\", [{\"outcome\": g, \"requests\": n, \"share\": pct(n, tot), \"share_of_decided\": pct(n, decided) if g in (\"No\", \"Yes\") else None} for g, n in oc.items()])\n\n# 2. Denial reasons, grouped into plain reasons. A request can carry more than one reason, so shares can add past 100.\nagg = {}\nfor code, p, n in I[\"reasons\"]:\n    r = explainer.reason(code)\n    a = agg.setdefault(r[\"key\"], {\"key\": r[\"key\"], \"reason\": r[\"title\"], \"requests\": 0, \"blocks\": 0, \"send\": r[\"send\"],\n                                  \"reply\": r[\"reply\"], \"next\": r[\"next\"], \"rule\": r[\"rule\"], \"dot_codes\": []})\n    a[\"requests\"] += p; a[\"blocks\"] += n; a[\"dot_codes\"].append(code or \"(blank)\")\nrs = sorted(agg.values(), key=lambda a: -a[\"requests\"])\nfor a in rs:\n    a[\"share\"] = pct(a[\"requests\"], oc[\"No\"])\n    a[\"dot_codes\"] = \" | \".join(a[\"dot_codes\"])\nout(\"reasons.json\", rs)\n\n# 3. Boroughs\nbo = {}\nfor b, s, p in I[\"borough\"]:\n    d = bo.setdefault(b, {\"borough\": b, \"requests\": 0, \"No\": 0, \"Yes\": 0, \"Still open\": 0, \"Closed another way\": 0})\n    d[\"requests\"] += p; d[group_of[s]] += p\nbrows = [{\"borough\": d[\"borough\"], \"requests\": d[\"requests\"], \"no\": d[\"No\"], \"yes\": d[\"Yes\"], \"open\": d[\"Still open\"],\n          \"yes_rate\": pct(d[\"Yes\"], d[\"No\"] + d[\"Yes\"])} for d in bo.values()]\nout(\"boros.json\", sorted(brows, key=lambda r: -r[\"yes_rate\"]))\n\n# 4. Community districts. Codes outside the 59 districts (parks, airports) are left out.\ndrows = []\nfor cb, n in I[\"cb_all\"].items():\n    if cb not in NAMES:\n        continue\n    y, no = I[\"cb_yes\"].get(cb, 0), I[\"cb_no\"].get(cb, 0)\n    drows.append({\"cd\": cb, \"district\": NAMES[cb], \"borough\": BORO[cb[0]], \"requests\": n, \"no\": no, \"yes\": y,\n                  \"yes_rate\": pct(y, y + no), \"small_sample\": (y + no) < 20})\nout(\"districts.json\", sorted(drows, key=lambda r: (-r[\"requests\"])))\n\n# 5. Requests per month (December 2026 is partial and left out)\nout(\"monthly.json\", [{\"month\": m, \"requests\": n} for m, n in I[\"monthly\"] if m < \"2026-12\"])\n\n# 6. Plain replies for real denied requests, built by rules (no AI)\nex = []\nfor q in S[\"requests\"]:\n    L = explainer.letter(q)\n    ex.append({\"projectcode\": q[\"projectcode\"], \"street\": explainer.title(q[\"onstreet\"]), \"borough\": q[\"borough\"], \"blocks\": len(q[\"blocks\"]),\n               \"dot_codes\": \" | \".join(sorted({c or \"(blank)\" for _, _, c in q[\"blocks\"]})), \"reasons\": \" | \".join(L[\"reasons\"]),\n               \"status\": L[\"status\"], \"letter\": L[\"text\"], \"held\": \" \".join(h[\"next\"] for h in L[\"held\"])})\nout(\"examples.json\", ex)\n\nready = sum(a[\"requests\"] for a in rs if a[\"send\"] == \"ready\")\nprint(f\"requests {tot}, no {oc['No']}, yes {oc['Yes']}, yes rate {pct(oc['Yes'], decided)}%, top reason {rs[0]['reason']} {rs[0]['share']}%, \"\n      f\"held no-reason {agg['no_reason']['requests']} ({agg['no_reason']['share']}%)\")\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "DOT Speed Reducer Tracking System (SRTS) (9n6h-pt9g), requests made 2025-01-01 to 2026-12-13, pulled 2026-12-15."
+  }
+ ]
+}

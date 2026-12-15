@@ -1,0 +1,196 @@
+{
+ "rows": [
+  {
+   "key": "slow_enough",
+   "reason": "Most drivers already go under 30 mph",
+   "requests": 2493,
+   "blocks": 3685,
+   "send": "ready",
+   "reply": "We measured car speeds on this block with radar. 85 out of 100 drivers were going slower than 30 mph. DOT adds a speed hump only where 85 out of 100 drivers go 30 mph or faster, so this block did not qualify.",
+   "next": "If speeding gets worse, or there is a new crash, you can ask again through 311. Your Community Board can also ask DOT for a new study.",
+   "rule": "The 85th percentile speed shall be equal to or greater than 30 mph.",
+   "dot_codes": "Does not qualify; Radar speeds BELOW criteria of 30.0 mph at 85%",
+   "share": 95.2
+  },
+  {
+   "key": "no_reason",
+   "reason": "No clear reason recorded",
+   "requests": 175,
+   "blocks": 273,
+   "send": "staff_reason_needed",
+   "reply": "",
+   "next": "No plain reply can be written because DOT did not record a clear reason. Staff must add one before the resident hears back.",
+   "rule": "Flagged by the explainer.",
+   "dot_codes": "other | See data information above or below. | (blank) | Test",
+   "share": 6.7
+  },
+  {
+   "key": "too_short",
+   "reason": "The block is too short",
+   "requests": 81,
+   "blocks": 105,
+   "send": "ready",
+   "reply": "The block is too short. A speed hump must sit at least 70 feet from the corner, and up to 150 feet from a traffic light or stop sign. On this block there is no spot that meets those rules.",
+   "next": "No new study is needed for this block. If a longer block nearby has speeding, you can ask for that block.",
+   "rule": "70 feet from the intersection on entry; 150 feet from a signal or stop-controlled intersection on exit (two-way).",
+   "dot_codes": "street too short",
+   "share": 3.1
+  },
+  {
+   "key": "speed_camera",
+   "reason": "A speed camera is already nearby",
+   "requests": 54,
+   "blocks": 169,
+   "send": "ready",
+   "reply": "There is a speed camera on this stretch of street. DOT does not put a speed hump or cushion within 1,000 feet of a speed camera on the same street.",
+   "next": "The camera already tickets drivers who speed here. If you see a problem the camera does not cover, you can tell 311.",
+   "rule": "Street shall be at least 1,000 feet clear of a speed camera located in the same segment.",
+   "dot_codes": "Speed Reducer (Hump or Cushion) denied for not being 1000' clear of speed camera | Speed Cushion denied for not being 1000' clear of a speed camera",
+   "share": 2.1
+  },
+  {
+   "key": "cushion_crashes",
+   "reason": "Bus or truck route without enough serious crashes",
+   "requests": 47,
+   "blocks": 152,
+   "send": "ready",
+   "reply": "This street is a bus or truck route, so it can only get a speed cushion, not a full hump. A speed cushion needs at least 5 people killed or seriously hurt per mile of street over the last 5 years. This block had fewer than that.",
+   "next": "You can ask your Community Board to request other safety changes from DOT, like better signs or signal timing.",
+   "rule": "Segments reviewed for speed cushions must have 5 KSI (killed or severely injured) per mile or above for the most recent 5-year period.",
+   "dot_codes": "Speed Cushion Denied Due To Failure By KSI.",
+   "share": 1.8
+  },
+  {
+   "key": "driveways",
+   "reason": "Too many driveways",
+   "requests": 43,
+   "blocks": 55,
+   "send": "ready",
+   "reply": "The block has too many driveways. A speed hump must be at least 5 feet from any driveway, and on this block there is no spot that leaves that space.",
+   "next": "No new study is needed for this block.",
+   "rule": "At least 5 feet from any driveway or curb cut on a local street.",
+   "dot_codes": "multiple impeding driveways / curb cuts",
+   "share": 1.6
+  },
+  {
+   "key": "outside_area",
+   "reason": "Block was outside the request",
+   "requests": 34,
+   "blocks": 53,
+   "send": "ready",
+   "reply": "This block is outside the stretch of street named in the request, so DOT did not study it.",
+   "next": "If you want this block studied, send a new request through 311 that names this exact block.",
+   "rule": "Only blocks inside the requested limits are studied.",
+   "dot_codes": "Block is outside requested study parameter limits.",
+   "share": 1.3
+  },
+  {
+   "key": "already_there",
+   "reason": "There is already a speed hump here",
+   "requests": 21,
+   "blocks": 27,
+   "send": "ready",
+   "reply": "This block already has a speed hump or speed cushion.",
+   "next": "If it is damaged or worn down, you can ask 311 to have it repaired.",
+   "rule": "Existing device on the block.",
+   "dot_codes": "Speed Hump has already been installed at the location. | Speed Cushion has already been installed at the location.",
+   "share": 0.8
+  },
+  {
+   "key": "multi_lane",
+   "reason": "Street has more than one lane each way",
+   "requests": 13,
+   "blocks": 36,
+   "send": "ready",
+   "reply": "This street has more than one moving lane in a direction. Speed humps can only go on streets with one moving lane each way.",
+   "next": "You can ask your Community Board to request other safety changes from DOT for wide streets.",
+   "rule": "Can be one-way or two-way but should have only one moving lane in each direction.",
+   "dot_codes": "multi-lane roadway",
+   "share": 0.5
+  },
+  {
+   "key": "street_shape",
+   "reason": "Street is not the right shape",
+   "requests": 5,
+   "blocks": 6,
+   "send": "ready",
+   "reply": "The shape of this street does not meet DOT's rules for a speed hump. It may be a dead end, too narrow, or have utility covers where the hump would go.",
+   "next": "No new study is needed for this block.",
+   "rule": "Two-way cushion segments with parking on both sides must be at least 35 feet wide; 2 to 5 feet from utility covers.",
+   "dot_codes": "dead end street | Speed Cushion denied because two-way street is less that 35' wide (while having legal parking on both sides) | street not wide enough | multiple impeding utilities in roadway",
+   "share": 0.2
+  },
+  {
+   "key": "stop_signs",
+   "reason": "Stop signs leave no room",
+   "requests": 4,
+   "blocks": 5,
+   "send": "ready",
+   "reply": "The block has stop signs at its end. A speed hump must be at least 150 feet from a stop sign on a two-way street, and this block has no spot that meets that rule.",
+   "next": "No new study is needed for this block.",
+   "rule": "150 feet between the speed reducer and a stop-controlled intersection for two-way streets.",
+   "dot_codes": "stop controls at end of roadway",
+   "share": 0.2
+  },
+  {
+   "key": "curve",
+   "reason": "Curve in the road",
+   "requests": 3,
+   "blocks": 3,
+   "send": "ready",
+   "reply": "The block has a curve. A speed hump must be at least 200 feet from a curve, so drivers can see it in time.",
+   "next": "No new study is needed for this block.",
+   "rule": "200 feet from a curve in the roadway.",
+   "dot_codes": "curve in roadway | limited sight distance due to curve in roadway",
+   "share": 0.1
+  },
+  {
+   "key": "conflict",
+   "reason": "Code says it qualifies, but the answer is no",
+   "requests": 2,
+   "blocks": 2,
+   "send": "staff_check",
+   "reply": "",
+   "next": "The code and the decision do not match. Staff must check this request before any reply goes out.",
+   "rule": "Flagged by the explainer.",
+   "dot_codes": "Qualifies for study; Radar speeds ABOVE criteria of 30.0 mph at 85%.",
+   "share": 0.1
+  },
+  {
+   "key": "no_speed_data",
+   "reason": "Not enough speed readings",
+   "requests": 2,
+   "blocks": 2,
+   "send": "staff_check",
+   "reply": "DOT could not collect enough speed readings on this block to decide.",
+   "next": "Staff should say if a new speed study will be scheduled before this reply goes out.",
+   "rule": "A decision needs a radar speed survey.",
+   "dot_codes": "Insufficient radar speed data recorded or provided.",
+   "share": 0.1
+  },
+  {
+   "key": "bus_volume",
+   "reason": "Too many buses",
+   "requests": 1,
+   "blocks": 1,
+   "send": "ready",
+   "reply": "More than 12 buses an hour use this street. DOT does not put speed cushions on streets with that many buses.",
+   "next": "You can ask your Community Board to request other safety changes from DOT.",
+   "rule": "Segments reviewed for speed cushions shall not exceed 12 buses per hour.",
+   "dot_codes": "Speed Cushion denied for failing bus volume criteria (more that 12 buses per hour)",
+   "share": 0.0
+  }
+ ],
+ "meta": [
+  {
+   "label": "build.py",
+   "value": "\"\"\"Speed Hump Request Explainer: what DOT decides on resident speed hump requests, and why, in plain words.\n\nUnit = one request (distinct projectcode). One request can cover many blocks, and SRTS keeps one row per block,\nso block counts (5,482 rows) are higher than request counts (2,994). Window: requests made Jan 1, 2025 to Dec 13, 2026.\nInputs are saved SoQL results from SRTS (9n6h-pt9g), see inputs.json. Runs offline.\n\"\"\"\nimport json, pathlib, sys\nH = pathlib.Path(__file__).parent\nsys.path[:0] = [str(H), str(H.parent)]\nfrom common import NAMES, BORO\nimport explainer\n\nI = json.loads((H / \"inputs.json\").read_text())\nS = json.loads((H / \"samples.json\").read_text())\nSRC = (H / \"build.py\").read_text()\nmeta = [{\"label\": \"build.py\", \"value\": SRC, \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": f\"{I['dataset_name']} ({I['dataset']}), requests made {I['window']['from']} to {I['window']['to']}, pulled {I['pulled']}.\"}]\ngroup_of = {s: g for g, l in I[\"groups\"].items() for s in l}\npct = lambda a, b: None if not b else round(a / b * 100, 1)\nout = lambda name, rows: (H / \"out\" / name).write_text(json.dumps({\"rows\": rows, \"meta\": meta}, indent=1))\n\n# 1. Outcomes\ntot = I[\"totals\"][\"requests\"]\noc = {g: sum(I[\"status\"][s] for s in l) for g, l in I[\"groups\"].items()}\nassert sum(oc.values()) == tot\ndecided = oc[\"No\"] + oc[\"Yes\"]\nout(\"outcomes.json\", [{\"outcome\": g, \"requests\": n, \"share\": pct(n, tot), \"share_of_decided\": pct(n, decided) if g in (\"No\", \"Yes\") else None} for g, n in oc.items()])\n\n# 2. Denial reasons, grouped into plain reasons. A request can carry more than one reason, so shares can add past 100.\nagg = {}\nfor code, p, n in I[\"reasons\"]:\n    r = explainer.reason(code)\n    a = agg.setdefault(r[\"key\"], {\"key\": r[\"key\"], \"reason\": r[\"title\"], \"requests\": 0, \"blocks\": 0, \"send\": r[\"send\"],\n                                  \"reply\": r[\"reply\"], \"next\": r[\"next\"], \"rule\": r[\"rule\"], \"dot_codes\": []})\n    a[\"requests\"] += p; a[\"blocks\"] += n; a[\"dot_codes\"].append(code or \"(blank)\")\nrs = sorted(agg.values(), key=lambda a: -a[\"requests\"])\nfor a in rs:\n    a[\"share\"] = pct(a[\"requests\"], oc[\"No\"])\n    a[\"dot_codes\"] = \" | \".join(a[\"dot_codes\"])\nout(\"reasons.json\", rs)\n\n# 3. Boroughs\nbo = {}\nfor b, s, p in I[\"borough\"]:\n    d = bo.setdefault(b, {\"borough\": b, \"requests\": 0, \"No\": 0, \"Yes\": 0, \"Still open\": 0, \"Closed another way\": 0})\n    d[\"requests\"] += p; d[group_of[s]] += p\nbrows = [{\"borough\": d[\"borough\"], \"requests\": d[\"requests\"], \"no\": d[\"No\"], \"yes\": d[\"Yes\"], \"open\": d[\"Still open\"],\n          \"yes_rate\": pct(d[\"Yes\"], d[\"No\"] + d[\"Yes\"])} for d in bo.values()]\nout(\"boros.json\", sorted(brows, key=lambda r: -r[\"yes_rate\"]))\n\n# 4. Community districts. Codes outside the 59 districts (parks, airports) are left out.\ndrows = []\nfor cb, n in I[\"cb_all\"].items():\n    if cb not in NAMES:\n        continue\n    y, no = I[\"cb_yes\"].get(cb, 0), I[\"cb_no\"].get(cb, 0)\n    drows.append({\"cd\": cb, \"district\": NAMES[cb], \"borough\": BORO[cb[0]], \"requests\": n, \"no\": no, \"yes\": y,\n                  \"yes_rate\": pct(y, y + no), \"small_sample\": (y + no) < 20})\nout(\"districts.json\", sorted(drows, key=lambda r: (-r[\"requests\"])))\n\n# 5. Requests per month (December 2026 is partial and left out)\nout(\"monthly.json\", [{\"month\": m, \"requests\": n} for m, n in I[\"monthly\"] if m < \"2026-12\"])\n\n# 6. Plain replies for real denied requests, built by rules (no AI)\nex = []\nfor q in S[\"requests\"]:\n    L = explainer.letter(q)\n    ex.append({\"projectcode\": q[\"projectcode\"], \"street\": explainer.title(q[\"onstreet\"]), \"borough\": q[\"borough\"], \"blocks\": len(q[\"blocks\"]),\n               \"dot_codes\": \" | \".join(sorted({c or \"(blank)\" for _, _, c in q[\"blocks\"]})), \"reasons\": \" | \".join(L[\"reasons\"]),\n               \"status\": L[\"status\"], \"letter\": L[\"text\"], \"held\": \" \".join(h[\"next\"] for h in L[\"held\"])})\nout(\"examples.json\", ex)\n\nready = sum(a[\"requests\"] for a in rs if a[\"send\"] == \"ready\")\nprint(f\"requests {tot}, no {oc['No']}, yes {oc['Yes']}, yes rate {pct(oc['Yes'], decided)}%, top reason {rs[0]['reason']} {rs[0]['share']}%, \"\n      f\"held no-reason {agg['no_reason']['requests']} ({agg['no_reason']['share']}%)\")\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "DOT Speed Reducer Tracking System (SRTS) (9n6h-pt9g), requests made 2025-01-01 to 2026-12-13, pulled 2026-12-15."
+  }
+ ]
+}

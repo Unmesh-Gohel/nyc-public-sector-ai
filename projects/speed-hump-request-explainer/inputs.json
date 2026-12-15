@@ -1,0 +1,60 @@
+{
+ "dataset": "9n6h-pt9g",
+ "dataset_name": "DOT Speed Reducer Tracking System (SRTS)",
+ "pulled": "2026-12-15",
+ "window": {"from": "2025-01-01", "to": "2026-12-13", "field": "requestdate"},
+ "queries": {
+  "status": "$select=projectstatus,count(distinct projectcode) as p&$where=requestdate>='2025-01-01'&$group=projectstatus",
+  "totals": "$select=count(distinct projectcode) as projects,count(*) as rows&$where=requestdate>='2025-01-01'",
+  "segments": "$select=segmentstatusdescription,count(*) as n&$where=requestdate>='2025-01-01'&$group=segmentstatusdescription",
+  "reasons": "$select=denialreason,count(distinct projectcode) as p,count(*) as n&$where=requestdate>='2025-01-01' AND projectstatus in(<denied statuses>)&$group=denialreason",
+  "borough": "$select=borough,projectstatus,count(distinct projectcode) as p&$where=requestdate>='2025-01-01'&$group=borough,projectstatus",
+  "cb_all": "$select=cb,count(distinct projectcode) as p&$where=requestdate>='2025-01-01'&$group=cb",
+  "cb_yes": "same, AND projectstatus in(<approved statuses>)",
+  "cb_no": "same, AND projectstatus in(<denied statuses>)",
+  "monthly": "$select=date_trunc_ym(requestdate) as m,count(distinct projectcode) as p&$where=requestdate>='2023-01-01'&$group=m"
+ },
+ "totals": {"requests": 2994, "block_rows": 5482},
+ "segments": {"Not Feasible": 5294, "Feasible": 188},
+ "status": {
+  "2nd Inspection requested": 2, "Accept planning proposal of Feasible": 70, "Accept planning proposal of Not Feasible, Closed": 2419,
+  "BC prioritized installation queue": 30, "Denied pre-inspection - Closed": 3, "Markings Completed": 3, "MOSAICS closed": 21,
+  "Planning denied Pre-inspection, Closed": 56, "Planning proposal - Feasible": 7, "Planning proposal - Not Feasible": 142,
+  "Reject planning proposal of Feasible, Closed": 2, "Reject planning proposal of Not Feasible - 2nd inspection requested, Closed": 4,
+  "Sent approved queue for prioritization": 1, "Signs Installed": 3, "Signs ordered": 1, "Study Assigned to Inspector": 89,
+  "Study Canceled, Closed": 10, "Study created": 20, "Study request passed to planning": 111
+ },
+ "groups": {
+  "No": ["Accept planning proposal of Not Feasible, Closed", "Planning denied Pre-inspection, Closed", "Denied pre-inspection - Closed", "Planning proposal - Not Feasible"],
+  "Yes": ["Accept planning proposal of Feasible", "BC prioritized installation queue", "Markings Completed", "MOSAICS closed", "Planning proposal - Feasible", "Sent approved queue for prioritization", "Signs Installed", "Signs ordered"],
+  "Still open": ["Study created", "Study Assigned to Inspector", "Study request passed to planning", "2nd Inspection requested"],
+  "Closed another way": ["Study Canceled, Closed", "Reject planning proposal of Feasible, Closed", "Reject planning proposal of Not Feasible - 2nd inspection requested, Closed"]
+ },
+ "reasons": [
+  ["Does not qualify; Radar speeds BELOW criteria of 30.0 mph at 85%", 2493, 3685],
+  ["other", 105, 173], ["street too short", 81, 105], ["Speed Cushion Denied Due To Failure By KSI.", 47, 152],
+  ["See data information above or below.", 47, 61],
+  ["Speed Reducer (Hump or Cushion) denied for not being 1000' clear of speed camera", 44, 150],
+  ["multiple impeding driveways / curb cuts", 43, 55], ["Block is outside requested study parameter limits.", 34, 53],
+  ["", 22, 38], ["multi-lane roadway", 13, 36], ["Speed Hump has already been installed at the location.", 12, 18],
+  ["Speed Cushion denied for not being 1000' clear of a speed camera", 10, 19],
+  ["Speed Cushion has already been installed at the location.", 9, 9], ["stop controls at end of roadway", 4, 5],
+  ["curve in roadway", 2, 2], ["Qualifies for study; Radar speeds ABOVE criteria of 30.0 mph at 85%.", 2, 2],
+  ["Insufficient radar speed data recorded or provided.", 2, 2], ["dead end street", 2, 2], ["Test", 1, 1],
+  ["Speed Cushion denied because two-way street is less that 35' wide (while having legal parking on both sides)", 1, 2],
+  ["street not wide enough", 1, 1], ["multiple impeding utilities in roadway", 1, 1],
+  ["Speed Cushion denied for failing bus volume criteria (more that 12 buses per hour)", 1, 1],
+  ["limited sight distance due to curve in roadway", 1, 1]
+ ],
+ "borough": [
+  ["Bronx","Accept planning proposal of Feasible",2],["Bronx","Accept planning proposal of Not Feasible, Closed",240],["Bronx","MOSAICS closed",2],["Bronx","Planning denied Pre-inspection, Closed",5],["Bronx","Planning proposal - Feasible",3],["Bronx","Planning proposal - Not Feasible",9],["Bronx","Sent approved queue for prioritization",1],["Bronx","Study Canceled, Closed",1],["Bronx","Study created",1],["Bronx","Study request passed to planning",9],
+  ["Brooklyn","2nd Inspection requested",1],["Brooklyn","Accept planning proposal of Feasible",7],["Brooklyn","Accept planning proposal of Not Feasible, Closed",783],["Brooklyn","BC prioritized installation queue",7],["Brooklyn","Denied pre-inspection - Closed",2],["Brooklyn","Markings Completed",1],["Brooklyn","MOSAICS closed",8],["Brooklyn","Planning denied Pre-inspection, Closed",3],["Brooklyn","Planning proposal - Not Feasible",45],["Brooklyn","Reject planning proposal of Not Feasible - 2nd inspection requested, Closed",2],["Brooklyn","Signs Installed",2],["Brooklyn","Signs ordered",1],["Brooklyn","Study Assigned to Inspector",5],["Brooklyn","Study Canceled, Closed",5],["Brooklyn","Study created",4],["Brooklyn","Study request passed to planning",12],
+  ["Manhattan","Accept planning proposal of Not Feasible, Closed",93],["Manhattan","Denied pre-inspection - Closed",1],["Manhattan","MOSAICS closed",1],["Manhattan","Planning denied Pre-inspection, Closed",3],["Manhattan","Planning proposal - Not Feasible",5],["Manhattan","Signs Installed",1],["Manhattan","Study Assigned to Inspector",1],["Manhattan","Study Canceled, Closed",1],
+  ["Queens","2nd Inspection requested",1],["Queens","Accept planning proposal of Feasible",19],["Queens","Accept planning proposal of Not Feasible, Closed",949],["Queens","BC prioritized installation queue",12],["Queens","Markings Completed",1],["Queens","MOSAICS closed",7],["Queens","Planning denied Pre-inspection, Closed",17],["Queens","Planning proposal - Feasible",4],["Queens","Planning proposal - Not Feasible",46],["Queens","Reject planning proposal of Feasible, Closed",1],["Queens","Reject planning proposal of Not Feasible - 2nd inspection requested, Closed",1],["Queens","Study Assigned to Inspector",26],["Queens","Study Canceled, Closed",2],["Queens","Study created",1],["Queens","Study request passed to planning",42],
+  ["Staten Island","Accept planning proposal of Feasible",42],["Staten Island","Accept planning proposal of Not Feasible, Closed",354],["Staten Island","BC prioritized installation queue",11],["Staten Island","Markings Completed",1],["Staten Island","MOSAICS closed",3],["Staten Island","Planning denied Pre-inspection, Closed",28],["Staten Island","Planning proposal - Not Feasible",37],["Staten Island","Reject planning proposal of Feasible, Closed",1],["Staten Island","Reject planning proposal of Not Feasible - 2nd inspection requested, Closed",1],["Staten Island","Study Assigned to Inspector",57],["Staten Island","Study Canceled, Closed",1],["Staten Island","Study created",14],["Staten Island","Study request passed to planning",48]
+ ],
+ "cb_all": {"101":6,"102":10,"103":8,"104":8,"105":2,"106":3,"107":12,"108":6,"109":16,"110":9,"111":4,"112":22,"201":8,"202":7,"203":6,"204":7,"205":13,"206":7,"207":17,"208":26,"209":24,"210":42,"211":48,"212":69,"301":59,"302":17,"303":42,"304":33,"305":62,"306":32,"307":42,"308":21,"309":19,"310":71,"311":53,"312":38,"313":28,"314":38,"315":82,"316":26,"317":58,"318":175,"355":2,"401":83,"402":30,"403":24,"404":18,"405":91,"406":58,"407":92,"408":73,"409":78,"410":122,"411":83,"412":163,"413":168,"414":44,"480":1,"482":1,"484":1,"501":196,"502":169,"503":232,"595":2},
+ "cb_yes": {"102":1,"111":1,"208":2,"209":1,"212":5,"305":2,"310":4,"311":2,"312":1,"314":1,"315":2,"317":2,"318":13,"407":4,"408":1,"409":2,"410":3,"411":3,"412":9,"413":19,"414":2,"501":13,"502":16,"503":28},
+ "cb_no": {"101":6,"102":9,"103":7,"104":8,"105":2,"106":3,"107":12,"108":6,"109":16,"110":9,"111":3,"112":21,"201":8,"202":7,"203":6,"204":6,"205":13,"206":6,"207":17,"208":24,"209":23,"210":38,"211":46,"212":61,"301":59,"302":17,"303":39,"304":31,"305":55,"306":31,"307":42,"308":21,"309":18,"310":66,"311":48,"312":37,"313":27,"314":37,"315":74,"316":23,"317":56,"318":156,"355":2,"401":81,"402":30,"403":23,"404":18,"405":88,"406":58,"407":78,"408":68,"409":74,"410":116,"411":68,"412":144,"413":127,"414":38,"480":1,"482":1,"501":155,"502":111,"503":152,"595":2},
+ "monthly": [["2023-01",58],["2023-02",85],["2023-03",110],["2023-04",162],["2023-05",249],["2023-06",281],["2023-07",179],["2023-08",216],["2023-09",150],["2023-10",195],["2023-11",140],["2023-12",93],["2024-01",98],["2024-02",92],["2024-03",109],["2024-04",138],["2024-05",164],["2024-06",169],["2024-07",147],["2024-08",143],["2024-09",141],["2024-10",137],["2024-11",92],["2024-12",58],["2025-01",68],["2025-02",65],["2025-03",87],["2025-04",109],["2025-05",140],["2025-06",124],["2025-07",104],["2025-08",111],["2025-09",133],["2025-10",133],["2025-11",93],["2025-12",67],["2026-01",56],["2026-02",63],["2026-03",161],["2026-04",178],["2026-05",210],["2026-06",218],["2026-07",162],["2026-08",173],["2026-09",186],["2026-10",181],["2026-11",135],["2026-12",37]]
+}
