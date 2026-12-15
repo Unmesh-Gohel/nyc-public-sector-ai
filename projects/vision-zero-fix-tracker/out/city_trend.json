@@ -1,0 +1,110 @@
+{
+ "rows": [
+  {
+   "year": 2012,
+   "n": 100545,
+   "injured": 27453,
+   "killed": 137,
+   "ped_injured": 5906
+  },
+  {
+   "year": 2013,
+   "n": 203742,
+   "injured": 55128,
+   "killed": 297,
+   "ped_injured": 11988
+  },
+  {
+   "year": 2014,
+   "n": 206046,
+   "injured": 51230,
+   "killed": 262,
+   "ped_injured": 11037
+  },
+  {
+   "year": 2015,
+   "n": 217708,
+   "injured": 51369,
+   "killed": 243,
+   "ped_injured": 10087
+  },
+  {
+   "year": 2016,
+   "n": 229837,
+   "injured": 60319,
+   "killed": 246,
+   "ped_injured": 11090
+  },
+  {
+   "year": 2017,
+   "n": 231007,
+   "injured": 60656,
+   "killed": 256,
+   "ped_injured": 11151
+  },
+  {
+   "year": 2018,
+   "n": 231564,
+   "injured": 61940,
+   "killed": 231,
+   "ped_injured": 11123
+  },
+  {
+   "year": 2019,
+   "n": 211487,
+   "injured": 61391,
+   "killed": 244,
+   "ped_injured": 10568
+  },
+  {
+   "year": 2020,
+   "n": 112924,
+   "injured": 44617,
+   "killed": 269,
+   "ped_injured": 6692
+  },
+  {
+   "year": 2021,
+   "n": 110558,
+   "injured": 51785,
+   "killed": 297,
+   "ped_injured": 7502
+  },
+  {
+   "year": 2022,
+   "n": 103888,
+   "injured": 51933,
+   "killed": 290,
+   "ped_injured": 8973
+  },
+  {
+   "year": 2023,
+   "n": 96608,
+   "injured": 54253,
+   "killed": 280,
+   "ped_injured": 9075
+  },
+  {
+   "year": 2024,
+   "n": 91317,
+   "injured": 54030,
+   "killed": 268,
+   "ped_injured": 9616
+  },
+  {
+   "year": 2025,
+   "n": 85560,
+   "injured": 49641,
+   "killed": 229,
+   "ped_injured": 9133
+  },
+  {
+   "year": 2026,
+   "n": 79798,
+   "injured": 48019,
+   "killed": 210,
+   "ped_injured": 8651
+  }
+ ],
+ "note": "2012 starts in July; 2026 is Jan to mid Dec"
+}

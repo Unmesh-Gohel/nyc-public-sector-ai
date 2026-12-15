@@ -11,6 +11,7 @@ Seven projects built on NYC Open Data, by Unmesh Gohel. Each one asks a real que
 | [Restaurant Inspection Prioritizer](projects/restaurant-inspection-prioritizer) | Shows where C grades cluster and proposes an open scoring rule to inspect the riskiest kitchens first. | [Dashboard](https://claude.ai/artifact/VJNQBYmngBizBqdpjjPVg7) |
 | [Consumer Complaint Spike Finder](projects/consumer-complaint-spike-finder) | Flags business types whose share of consumer complaints suddenly jumps, and explains why. | [Dashboard](https://claude.ai/artifact/RLE6cVoCipQUSKg2zvU5SX) |
 | [Small Business Pulse](projects/small-business-pulse) | Tracks new business licenses as a monthly pulse, and separates real growth from new rules. | [Dashboard](https://claude.ai/artifact/JrDyBPwwnKjDND6FQuex1Y) |
+| [Vision Zero Fix Tracker](projects/vision-zero-fix-tracker) | Finds the most dangerous corners for people walking and biking that still have no safety fix, and checks whether past fixes worked. | [Dashboard](https://claude.ai/artifact/D2CN4VAPRTCjqAMVuAT3oe) |
 
 ## How it is built
 - `projects/<name>/` holds the saved query results (`inputs.json` and friends), a `build.py`, and the `out/` files each dashboard reads. Each output file carries the code that made it.
@@ -47,6 +48,7 @@ One Jupyter notebook per project in [`notebooks/`](notebooks/). Each one explain
 | 07 | [Small Business Pulse](notebooks/07_small_business_pulse.ipynb) |
 | 08 | [Precinct Gap Finder](notebooks/08_precinct_gap_finder.ipynb) (code in its own repo, `nyc-precinct-gap-finder`; set `PGF_PATH` or clone it next to this repo) |
 | 09 | [FDNY Gap Finder](notebooks/09_fdny_gap_finder.ipynb) (code in its own repo, `nyc-fdny-gap-finder`; set `FGF_PATH` or clone it next to this repo) |
+| 11 | [Vision Zero Fix Tracker](notebooks/11_vision_zero_fix_tracker.ipynb) |
 
 ```
 pip install -e .[dev,notebooks]

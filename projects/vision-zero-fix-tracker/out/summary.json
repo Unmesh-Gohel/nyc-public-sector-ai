@@ -1,0 +1,39 @@
+{
+ "rows": [
+  {
+   "window": "Dec 1, 2023 to Nov 30, 2026",
+   "checked": 186,
+   "status": {
+    "No fix on record": 26,
+    "Recent fix": 46,
+    "Older fix, still dangerous": 114
+   },
+   "top25_status": {
+    "No fix on record": 3,
+    "Recent fix": 5,
+    "Older fix, still dangerous": 17
+   },
+   "list_crashes": 6473,
+   "list_walk_bike_hurt": 2268,
+   "list_killed": 26,
+   "city_crashes": 261210,
+   "city_walk_bike_hurt": 42536,
+   "city_killed": 721,
+   "before_after": {
+    "projects": 181,
+    "judged": 64,
+    "too_few": 117,
+    "before_hurt": 1406,
+    "after_hurt": 1180,
+    "expected_after": 1290.5,
+    "vs_expected": -0.086,
+    "Fewer injuries than expected": 27,
+    "Fewer injuries than expected (clear)": 14,
+    "About as expected": 19,
+    "About as expected (clear)": 0,
+    "More injuries than expected": 18,
+    "More injuries than expected (clear)": 8
+   }
+  }
+ ]
+}

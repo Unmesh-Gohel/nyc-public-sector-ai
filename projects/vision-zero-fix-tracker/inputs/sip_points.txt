@@ -1,0 +1,442 @@
+# DOT Street Improvement Projects, intersections (shr7-eqdc), ordered by end_date. name|end_date|lat|lon
+Sedgwick Ave & Fordham Rd|2009-06-03|40.86268|-73.90902
+Jackson Avenue at Pulaski Bridge|2009-07-31|40.74316|-73.95146
+Church Ave at Ocean Ave|2009-09-04|40.65008|-73.96101
+Flatbush Ave at Church Ave|2009-09-25|40.65039|-73.95871
+Hillside Avenue|2009-09-30|40.71228|-73.78535
+Metropolitan/Bushwick Aves|2009-10-31|40.71493|-73.94209
+Flatbush Ave and Ave H|2009-11-04|40.63171|-73.94648
+Atlantic Avenue and Boerum Place|2009-12-31|40.68914|-73.99071
+Classon Ave at BQE|2009-12-31|40.69819|-73.96190
+1st Avenue & E 57th Street|2009-12-31|40.75831|-73.96292
+Avenue C & E 18th Street|2010-04-14|40.73098|-73.97402
+Ave P & Stillwell Ave|2010-04-20|40.60746|-73.98693
+Queens Blvd at Broadway|2010-05-05|40.73675|-73.87767
+Targee/Vanderbilt/Hillside|2010-05-24|40.61515|-74.08471
+Lenox Ave & W 125th St|2010-07-30|40.80777|-73.94548
+Water & Whitehall Streets|2010-09-02|40.70269|-74.01231
+Empire/Ocean/Flatbush|2010-09-03|40.66309|-73.96239
+Liberty Ave/Rockaway Blvd at Cross Bay/Woodhaven Blvds|2010-12-03|40.68059|-73.84424
+Hylan Blvd and Steuben St|2011-04-01|40.59849|-74.07845
+7th Ave / Fort Hamilton Pkwy / 78th St|2011-05-12|40.62507|-74.01755
+7 Av and W 23 St|2011-06-30|40.74410|-73.99564
+36th Ave & Vernon Blvd|2011-07-01|40.76199|-73.94247
+Smith Street|2011-08-18|40.68227|-73.99348
+N 12th and Union Ave|2011-10-06|40.71922|-73.95248
+Flatbush Av Ext|2011-11-01|40.69364|-73.98330
+Grand Concourse at E 183 St|2011-12-02|40.85742|-73.89996
+4th Avenue|2011-12-06|40.68377|-73.97877
+Queens Blvd and 69 St|2011-12-16|40.74026|-73.89585
+Hillside Avenue|2012-05-07|40.71517|-73.77647
+Vleigh Place|2012-07-09|40.72684|-73.82121
+Parkside & Ocean Avenues|2012-07-16|40.65488|-73.96188
+Atlantic Avenue at Entrance to BQE|2012-07-30|40.69137|-73.99845
+Prospect Park West|2012-09-12|40.66682|-73.97500
+86th Street (Brooklyn)|2012-09-21|40.62313|-74.02971
+71st Avenue (Myrtle Av/Stephen St)|2012-10-04|40.70059|-73.89947
+7th Ave S at Bleecker St|2012-10-12|40.73229|-74.00359
+Cooper Avenue & 73rd Place|2012-10-22|40.70433|-73.87623
+East New York Ave at Atlantic Ave|2012-11-15|40.67564|-73.90302
+East New York Ave at Fulton Street|2012-11-15|40.67675|-73.90043
+North Flatbush Avenue|2012-11-19|40.67805|-73.97304
+Jewel Avenue & 69 Road|2012-12-11|40.72740|-73.83384
+Broadway & West 155th Street|2013-05-02|40.83276|-73.94582
+Broadway at Bedford and Driggs|2013-05-14|40.71030|-73.96387
+Frost Street at Meeker Ave|2013-05-29|40.71772|-73.94856
+Broadway / Wadsworth Ave / W 173 St|2013-05-31|40.84487|-73.93862
+W 70th Street and West End Ave|2013-08-21|40.77848|-73.98545
+Greenpoint Ave & Van Dam St|2013-09-10|40.73431|-73.93801
+W 177th Street and Cabrini Blvd|2013-10-12|40.84859|-73.94122
+3rd Avenue at 86th & 79th|2013-10-17|40.77655|-73.95564
+Atlantic and Elton|2013-11-04|40.67809|-73.88420
+Metropolitan and 71st|2013-11-05|40.71047|-73.85092
+8th Ave and 52nd Street (Brooklyn)|2013-11-11|40.64000|-74.00488
+Pelham Parkway Ramp Crossings|2013-11-19|40.85608|-73.83136
+Ocean Parkway and Church Ave|2013-11-26|40.64492|-73.97440
+9th Avenue at 36th Street|2013-12-04|40.75500|-73.99613
+34th Avenue at 114th Street|2013-12-12|40.75730|-73.85425
+Astoria Boulevard and Boody St|2013-12-31|40.76574|-73.89247
+43 St and 9 Ave|2014-05-14|40.75910|-73.99214
+3rd Ave and 60th St|2014-05-30|40.76218|-73.96613
+Northern Boulevard & 61st St|2014-06-04|40.75390|-73.90121
+Ocean Parkway & Church Avenue|2014-06-13|40.64492|-73.97440
+46th Street and Queens Blvd|2014-07-28|40.74316|-73.91870
+Albany Crescent & Bailey Avenue|2014-08-01|40.87688|-73.90339
+Rockaway Point Blvd at B 169 St|2014-08-15|40.56759|-73.88277
+Myrtle Ave-Wyckoff Ave-Palmetto St|2014-09-02|40.69956|-73.91107
+Douglaston Pkwy|2014-09-03|40.76729|-73.74686
+Broadway and Dyckman|2014-10-03|40.86553|-73.92727
+40th Street and Queens Blvd|2014-10-23|40.74381|-73.92426
+Queens Boulevard at 71st Avenue|2014-10-31|40.72157|-73.84390
+South St and Old Slip|2014-11-01|40.70311|-74.00785
+Riverside Dr 72-79|2014-11-22|40.78442|-73.98417
+Broadway (Elmhurst)|2014-12-03|40.74249|-73.88325
+Ditmas Ave and Ralph Ave|2014-12-05|40.64465|-73.91973
+6th Avenue at West Houston Street|2015-01-23|40.72829|-74.00287
+EL Grant Highway at Washington Bridge|2015-02-08|40.84419|-73.92292
+Astoria Boulevard at 31st and 33rd Streets|2015-04-11|40.77052|-73.91680
+East Houston Street at Crosby Street|2015-04-28|40.72521|-73.99584
+Forest/Myrtle/George|2015-07-01|40.70050|-73.90020
+Park Ave 103, 107-111|2015-07-13|40.79421|-73.94695
+Atlantic Ave and Washington Ave|2015-08-07|40.68101|-73.96432
+41 St and 9 Ave|2015-08-15|40.75783|-73.99307
+Broadway, Jefferson Av, and Saratoga Av|2015-08-18|40.68698|-73.91784
+Pearl St at Peck Slip and Beekman St|2015-10-05|40.70846|-74.00295
+Pennsylvania Ave|2015-10-09|40.65993|-73.89165
+34th Street and 7th Avenue Bus Bulb and Safety Improvements|2015-11-11|40.75099|-73.99062
+York and Washington|2015-11-13|40.70163|-73.98968
+8 and 9 Ave Split LPIs 2015|2015-11-14|40.76245|-73.98722
+Bruckner Blvd at Hunts Pt Ave|2015-11-16|40.82018|-73.89066
+Adam Clayton Powell Jr Blvd 2015|2015-12-09|40.81254|-73.94572
+19th St & 10th Ave|2015-12-10|40.65583|-73.98122
+Fulton St and Truxton St|2016-01-01|40.67710|-73.90828
+Ocean Avenue and Parkside Avenue|2016-02-02|40.65488|-73.96188
+Ralph Ave and E 98th St|2016-04-26|40.66425|-73.92210
+Surf Av and Stillwell Av Phase 2|2016-05-24|40.57557|-73.98122
+77th Ave and 81st St|2016-06-08|40.70641|-73.86856
+E 138 St and Exterior St|2016-07-09|40.81367|-73.93124
+Fulton St and Bedford Ave|2016-07-14|40.68064|-73.95337
+33rd Street Plaza|2016-07-18|40.75031|-73.99298
+Flatbush Ave and 5th Ave|2016-07-23|40.68251|-73.97632
+Cathedral Pkwy Connection|2016-07-31|40.80468|-73.96805
+E 66th Street|2016-10-14|40.76545|-73.96228
+Eastern Pkwy at Brooklyn/Kingston Aves|2016-11-03|40.66948|-73.94358
+Rockland Ave, Forest Hill Rd and Brielle Ave|2016-11-15|40.58881|-74.14223
+E 150 St & Tinton Ave|2016-11-23|40.81346|-73.90605
+Jamaica Ave at Jackie Robinson Pkwy|2016-12-02|40.67813|-73.89764
+Woodhaven Blvd & Jamaica Ave 2016|2016-12-02|40.69366|-73.85216
+St Marks Ave & Classon Ave|2016-12-05|40.67663|-73.95943
+Forest Ave, South Ave to Willowbrook Rd|2016-12-08|40.62629|-74.15859
+Atlantic Ave and Court Street|2016-12-09|40.68969|-73.99236
+Main St Pedestrian Safety Islands along SBS Route|2016-12-12|40.75351|-73.82773
+West Street and Chambers Street|2016-12-14|40.71725|-74.01304
+4th Ave and Atlantic Ave|2016-12-15|40.68442|-73.97839
+Flatbush Ave and Church Ave|2017-01-02|40.65008|-73.96101
+Midtown Split LPI Phase 1|2017-01-12|40.76255|-73.98035
+Washington Ave, Park Ave, 3rd Ave (CES 55)|2017-03-01|40.83619|-73.90396
+8 Av and W 38 St Split-LPI|2017-03-07|40.75471|-73.99163
+Park Ave and 110th St|2017-04-18|40.79547|-73.94604
+Broadway, West End Ave (Collegiate School)|2017-04-28|40.78376|-73.98102
+Flatbush Ave, Lincoln Rd and Washington Ave|2017-05-17|40.66093|-73.96078
+Myrtle Ave & Fresh Pond Rd|2017-06-01|40.70080|-73.89457
+White Plains Rd, Barnes Ave (PS 21)|2017-06-01|40.88758|-73.85924
+Kings Highway and E 34 / E 35 Street|2017-06-09|40.61990|-73.94134
+Jewel Ave and 164th St|2017-07-18|40.73165|-73.80518
+Broadway, 22 to 25|2017-07-20|40.74291|-73.98858
+Flatbush Ave and Belt Pkwy|2017-07-27|40.59631|-73.90793
+Rockland Ave, Forest Hill Rd, Manor Rd|2017-08-01|40.58623|-74.12776
+Dahill Rd at 17th Ave and 42nd St|2017-08-03|40.63348|-73.97897
+Conduit Blvd, Atlantic to Sutter Av|2017-08-17|40.67706|-73.86980
+Borough Park Enhanced Crossings|2017-08-22|40.62134|-73.98204
+167 St, Grant Ave to College Ave (JHS 22)|2017-09-01|40.83305|-73.91424
+Ditmas Ave, 18 Ave (Yeshiva Torah Temimah)|2017-09-01|40.63515|-73.97060
+DeKalb Ave and Willoughby Ave|2017-09-05|40.69195|-73.96964
+116th St, Riverside Dr to Broadway|2017-09-16|40.80843|-73.96488
+137 St and Leavitt St|2017-09-19|40.76569|-73.82913
+8 and 9 Ave Split LPIs 2017|2017-09-25|40.75838|-73.99081
+W 259 St & Netherland Ave|2017-09-29|40.90694|-73.90459
+Riverside Dr and W 95th St|2017-10-31|40.79553|-73.97593
+54th Ave and 69th Pl|2017-11-11|40.72909|-73.89456
+Jerome Av & Burnside Av|2017-11-16|40.85382|-73.90733
+Adam C Powell Jr Blvd, 126 to 128 St (PS 154)|2017-11-30|40.81039|-73.94766
+Jay St and Prospect St|2017-12-20|40.70063|-73.98662
+PS 306 (Jerome Ave and W 177 St)|2017-12-31|40.85057|-73.91092
+Columbia Pl and State St|2018-01-24|40.69225|-73.99893
+4th Ave at 38 St (MS 136)|2018-02-01|40.65323|-74.00564
+Beekman St and Front St|2018-04-23|40.70722|-74.00274
+Lefferts Blvd & Grenfell St|2018-04-25|40.70867|-73.83069
+Evergreen Ave and Bushwick Ave (PS 299)|2018-05-01|40.69056|-73.91809
+59 St and Ft Hamilton Pkwy|2018-05-25|40.63358|-74.00482
+Seaview Ave and E 108th St|2018-05-29|40.63907|-73.88160
+Bay Parkway and Av J|2018-05-31|40.62396|-73.97244
+38th and 39th Aves|2018-06-14|40.75424|-73.93387
+Irving Ave, Myrtle Ave, Green Ave, Knickerbocker Ave (PS 116, IS 383)|2018-07-01|40.69921|-73.91744
+Conklin Ave at E 96th St|2018-07-03|40.64378|-73.90218
+Midtown Split Phases 2018|2018-07-07|40.75937|-73.97911
+Sunset Ave and Joseph Ave|2018-07-16|40.60243|-74.13609
+Riverdale Ave at Pennsylvania and New Jersey Aves (PS 13)|2018-08-01|40.66330|-73.89316
+W 235 St at Oxford and Cambridge Ave|2018-08-10|40.88540|-73.90858
+Grand Concourse, 156 St - 158 St|2018-08-20|40.82444|-73.92397
+Boston Rd and Allerton Ave|2018-08-29|40.86548|-73.86251
+Eastern Parkway, Franklin and Bedford|2018-08-29|40.67035|-73.95663
+10th Av and 39th St|2018-08-29|40.75773|-73.99685
+Heath Ave and Summit Pl|2018-08-30|40.87811|-73.90124
+E New York Ave, Rochester Ave, Rutland Rd (PS 398)|2018-09-01|40.66425|-73.92775
+Irwin Ave at W 232 and W 238|2018-09-08|40.88446|-73.90558
+Bushwick Ave & Eastern Pkwy|2018-09-15|40.68148|-73.90406
+S Conduit Ave, 149th Ave & 88th St|2018-09-17|40.66992|-73.84783
+Austin St|2018-09-19|40.71974|-73.84371
+Driggs Ave & Union Ave|2018-09-19|40.72045|-73.95271
+Rockaway Blvd and Guy Brewer Blvd|2018-09-24|40.65608|-73.76743
+Rockaway Pkwy at Rutland Rd and Kings Hwy|2018-10-12|40.66157|-73.92063
+5th Street|2018-10-20|40.74367|-73.95679
+Briggs Ave and E 196 St|2018-10-22|40.86703|-73.89111
+Lott Ave & Amboy St (RRFB Pilot)|2018-10-23|40.65738|-73.91150
+Richmond Rd and Amboy Rd|2018-10-30|40.57506|-74.12179
+South Williamsburg|2018-10-30|40.70376|-73.95386
+Anderson Ave & W 164 St|2018-11-08|40.83214|-73.92728
+Lafayette Ave and Morrison Ave|2018-11-19|40.82015|-73.87247
+Francis Lewis Blvd and 26th Ave|2018-11-21|40.77303|-73.79566
+White Plains Rd and Burke Ave|2018-11-21|40.87144|-73.86716
+Westchester Ave (Colgate Ave and Manor Ave)|2018-11-21|40.82867|-73.87919
+Fox St and Longwood Ave|2018-11-28|40.81680|-73.89704
+Willoughby Ave, Grand to Emerson Pl|2018-12-10|40.69219|-73.96282
+Vanderbilt Ave at E 2nd St and E 3rd St|2018-12-19|40.65221|-73.97955
+108th St and Horace Harding Expy|2018-12-21|40.73700|-73.85169
+Lexington Ave and 59th St|2019-03-31|40.76254|-73.96796
+Grand Ave, Goldsmith St to Seabury St (PS 13 Annex)|2019-04-02|40.73600|-73.87959
+Myrtle Ave, Cypress Ave to Weirfield St (PS 239)|2019-04-02|40.70014|-73.90486
+Northern Blvd, 98 St to 101 St (PS 92)|2019-04-02|40.75667|-73.86886
+Jamaica Ave, 125th St to 127th St (PS 54)|2019-04-02|40.70118|-73.82478
+Colden St & Geranium Ave (RRFB Pilot)|2019-04-16|40.74986|-73.82240
+Prospect Ave and Grote St|2019-04-17|40.85071|-73.88420
+E 134 St and Willis Ave|2019-05-03|40.80647|-73.92454
+Bryant and Seneca|2019-05-10|40.81899|-73.88670
+Bedford St and 6 Ave|2019-05-13|40.72844|-74.00278
+Coney Island Av and Cortelyou Rd|2019-05-29|40.63914|-73.96876
+142 St and Van Wyck Expwy SR|2019-06-14|40.69137|-73.80988
+Linden Blvd, Williams Ave and Van Siclen Ave|2019-06-14|40.65924|-73.89096
+23rd St and 2nd Ave|2019-07-10|40.73789|-73.98091
+Grand Concourse, 140 - 150 St|2019-07-12|40.82006|-73.92657
+Atlantic Ave at Boerum Pl|2019-07-12|40.68914|-73.99071
+Atlantic Av and Grand Av|2019-07-18|40.68047|-73.96134
+E 219 St at Willett Ave|2019-07-19|40.88403|-73.86425
+Northern Blvd, 146 St to 147 St|2019-07-24|40.76491|-73.81980
+43rd Ave and Hunter St|2019-08-05|40.74823|-73.94168
+Fulton Ave and E 174 St|2019-08-06|40.84207|-73.89749
+Alaska St & Castleton Ave|2019-08-09|40.63430|-74.12024
+76 St & 46 Ave|2019-08-14|40.74026|-73.88827
+Atlantic Ave and Furman St|2019-09-04|40.69190|-74.00019
+Pennsylvania Ave 2019, Delmar Loop and Hornell Loop|2019-09-09|40.64790|-73.88181
+E Fordham Rd, Washington Ave to Arthur Ave|2019-10-04|40.85923|-73.88668
+Northern Blvd and 204th St|2019-10-16|40.75758|-73.77955
+54th Ave and 69th Pl Phase 2|2019-10-21|40.72909|-73.89456
+Flushing Ave and Varick Ave/Irving Ave|2019-11-01|40.70565|-73.92646
+Woodhaven Blvd 2019|2019-11-02|40.69732|-73.85365
+University Ave, 165 St - 166 St|2019-11-04|40.83530|-73.92980
+Kappock and Palisade|2019-11-10|40.88271|-73.92023
+Ocean Pkwy and Church Ave|2019-11-15|40.64492|-73.97440
+Beach 17 & Plainview Ave|2019-11-25|40.59788|-73.75088
+Eastern Parkway Phase II|2019-12-04|40.67009|-73.95114
+Westchester Ave (Noble Ave and Pugsley Ave)|2019-12-13|40.83219|-73.86387
+Kosciuszko & Bedford Ave|2019-12-23|40.69018|-73.95527
+Southern Blvd and Boston Rd (Paint)|2019-12-30|40.83737|-73.88777
+Linden Blvd, Troy Ave to E 48 St|2020-01-31|40.65356|-73.93446
+65 St, Bay Pkwy to W 6 St|2020-05-22|40.61362|-73.98107
+Mt Eden and Morris Heights School Safety Phase 2|2020-07-22|40.84064|-73.91195
+Hillside Ave, Van Wyck SR W to 139th St|2020-08-17|40.70430|-73.81484
+Rockaway Beach Blvd 2020|2020-09-22|40.58317|-73.82460
+Waldo Ave and W 238th St|2020-11-02|40.88708|-73.90414
+Neptune Ave and W 5th St|2020-11-06|40.57980|-73.97183
+Avenue St John and Kelly Street|2020-11-09|40.81529|-73.90261
+Linden Blvd (Schenck Ave and Ashford St)|2020-11-18|40.66208|-73.88248
+Westchester Ave and St Peters Ave|2020-12-07|40.83854|-73.84458
+Conduit Blvd, Crescent St and Forbell St|2020-12-10|40.67593|-73.86678
+White Plains Rd and Arnow Ave|2021-01-12|40.86789|-73.86728
+Eastern Pkwy Phase III, New York Ave to Ralph Ave|2021-01-27|40.66902|-73.93566
+Roosevelt Ave and Woodside Ave|2021-04-29|40.74539|-73.90558
+8th Ave and 18th St|2021-05-17|40.65901|-73.98509
+Colden St at Cherry Ave|2021-05-21|40.75300|-73.82551
+Sand Lane and Robin Rd|2021-05-24|40.59246|-74.06815
+139 St, Manton St and 85 Dr|2021-05-24|40.70882|-73.81684
+147th St & Barclay Ave|2021-06-02|40.76063|-73.81768
+Amsterdam Ave and E 110 St|2021-06-10|40.80297|-73.96386
+Morningside Dr, 113-114|2021-06-18|40.80435|-73.96020
+E 149 St Better Buses 2021 (Concrete)|2021-07-02|40.81625|-73.91962
+Manhattan Ave and Eckford St|2021-07-09|40.72035|-73.94779
+Marine Ave, Ridge Blvd and 95 St|2021-07-20|40.61793|-74.03630
+Webster Ittner 2021 Concrete Follow Up|2021-07-26|40.84497|-73.90247
+Riverside Dr and W 135th St|2021-07-29|40.82114|-73.95752
+Flushing Ave, Humboldt St to Bushwick Ave|2021-08-03|40.70145|-73.93882
+Beach Front Rd and Beach 67th St|2021-08-12|40.58784|-73.79563
+Park Lane South and Myrtle Ave|2021-08-20|40.70110|-73.84156
+Union Tpke and Austin St 2021|2021-09-13|40.71314|-73.83373
+W 229th St and Heath Ave|2021-09-30|40.87429|-73.90371
+Queens Bl & 84 Dr|2021-10-01|40.70887|-73.81871
+Briggs Ave & E Kingsbridge Rd|2021-10-13|40.86317|-73.89419
+14th St and Washington St|2021-11-18|40.74163|-74.00697
+8th Ave Curb Extensions, 61 St to 52nd St|2021-11-23|40.63746|-74.00751
+Columbia St and Stanton St|2021-12-03|40.71867|-73.97942
+Columbus Ave Concrete 62-59|2021-12-10|40.77047|-73.98386
+Amsterdam Ave 2021 Ped Islands|2021-12-10|40.79228|-73.97166
+Kings Hwy (Church Ave to Schenectady Ave)|2021-12-22|40.64315|-73.92634
+Hill St & Warren St|2022-01-25|40.62083|-74.08189
+Elmwood Ave & Ocean Pkwy|2022-01-25|40.62756|-73.97139
+W 40th St, 9th Ave to 8th Ave|2022-02-21|40.75655|-73.99214
+36 Av/Vernon Blvd|2022-03-15|40.76199|-73.94247
+GCP SR/McLaughlin Av and 188th St|2022-04-04|40.72174|-73.77676
+Mt Hope Pl & Walton Ave|2022-04-25|40.84908|-73.90945
+54 St & Ft Hamilton Pkwy|2022-04-27|40.63598|-74.00124
+Chauncey St & Malcolm X Blvd|2022-05-05|40.68050|-73.92857
+GCP SR N and 164th St|2022-05-18|40.71635|-73.80318
+E 158 St & Cauldwell Ave|2022-05-27|40.82011|-73.90819
+Elm Ave & Coney Island Ave|2022-06-06|40.61659|-73.96362
+Linden Blvd at Atkins Ave|2022-07-05|40.66525|-73.87512
+Linden Blvd and Snediker Ave|2022-07-14|40.65753|-73.89796
+Shore Front Pkwy, Beach 96th St and Beach 102nd Lane|2022-08-02|40.58235|-73.82087
+E 163 St & Grant Ave|2022-08-02|40.82755|-73.91847
+117 St & Lenox Ave|2022-08-29|40.80267|-73.94911
+Broadway, Flushing Ave and Graham Ave|2022-08-30|40.70081|-73.94207
+7 Ave, Commerce St, Grove Street|2022-09-09|40.73263|-74.00318
+Canal St: Hudson St to 6th Ave|2022-09-09|40.72325|-74.00728
+76 Ave & Main St|2022-09-26|40.72266|-73.81978
+90 St & 31 Ave|2022-09-28|40.76001|-73.87860
+Columbus Pl & Atlantic Ave|2022-10-13|40.67707|-73.92282
+PPW and 19th St|2022-11-11|40.65715|-73.98344
+E 28 St and Park Ave|2022-11-12|40.74330|-73.98401
+White Plains Rd at Bronxdale Ave|2022-12-01|40.85159|-73.86780
+Homelawn St and Grand Central Parkway|2022-12-05|40.71888|-73.79090
+Eastern Pkwy Ped Ramps|2022-12-07|40.67021|-73.95109
+Liberty Avenue & Junius Street|2022-12-07|40.67330|-73.90391
+43 Ave and 108 St|2022-12-08|40.74869|-73.85772
+Queens Blvd, 71 Ave to 72 Ave, Eliot Ave, Woodhaven Blvd|2022-12-08|40.72807|-73.85815
+Linden Blvd (Drew St & Eldert Lane)|2022-12-08|40.66958|-73.86189
+McGuinness Blvd intersections 2022|2022-12-09|40.72580|-73.94852
+Grand Ave & Macombs Rd|2022-12-20|40.84646|-73.91686
+7th Ave and 55th St|2022-12-28|40.63964|-74.00882
+7th Avenue and 53rd St|2022-12-28|40.64077|-74.00766
+Eastern Pkwy Phase IV|2023-03-23|40.66854|-73.92698
+Bronxwood Ave & E 225 St|2023-05-23|40.88598|-73.85472
+Grant St & Humboldt St|2023-06-02|40.71180|-73.94223
+100 St & McIntosh St|2023-06-09|40.76454|-73.86979
+Westchester Ave (Edison Ave to Hobart Ave)|2023-06-09|40.84714|-73.83218
+Queens Blvd and 70 Rd|2023-06-12|40.72162|-73.84523
+6 Ave & 50 St|2023-06-13|40.64378|-74.00812
+Main St and Maple Ave|2023-06-14|40.75539|-73.82828
+Alderton St and 63 Dr|2023-06-16|40.72618|-73.86489
+Jamaica Ave & 170 St|2023-06-20|40.70720|-73.78966
+7 Ave and 54 St|2023-06-27|40.64021|-74.00824
+Glenwood Rd and E 31 St|2023-06-27|40.63406|-73.94681
+Dyre Ave and Light St|2023-07-11|40.88781|-73.83129
+Gunther Ave & Pitman Ave|2023-07-25|40.89552|-73.85040
+Bronx Blvd & Nereid Ave|2023-07-25|40.89982|-73.85780
+2 Ave & E 54 St|2023-07-27|40.75738|-73.96670
+18 Ave & 47 St|2023-08-08|40.62945|-73.97986
+Davidson Ave and West Burnside Ave|2023-08-14|40.85382|-73.90850
+Plaza St Curb Extensions|2023-08-16|40.67421|-73.97015
+Bivona St & Reeds Mill Ln|2023-09-05|40.88205|-73.83223
+Buffalo St and Hylan Blvd|2023-09-05|40.55654|-74.12813
+Hillside Ave, Hollis Ct Blvd to 212 St|2023-09-06|40.72443|-73.75453
+Eastern Pkwy Ramps Phase 2|2023-09-11|40.66876|-73.92825
+Shore Front Pkwy at Beach 81 and Beach 77|2023-09-21|40.58638|-73.80557
+E Fordham Rd & Elm Pl|2023-09-22|40.86194|-73.89372
+21 St & 40 Ave|2023-09-22|40.75523|-73.94124
+Jay St at Sands St Upgrade|2023-09-29|40.69993|-73.98682
+Cropsey Ave & Bay 53 St|2023-10-05|40.58296|-73.98636
+58th St and Ft Hamilton Pkwy|2023-10-05|40.63406|-74.00411
+College Point Blvd & 41 Ave|2023-10-16|40.75632|-73.83368
+E 17 St & Ave L|2023-10-18|40.62061|-73.95860
+Myrtle Ave & Ashland Pl|2023-10-25|40.69349|-73.97917
+Jamaica Ave, 211 St & 217 St|2023-10-25|40.71643|-73.74363
+West 24 St & Mermaid Ave|2023-11-01|40.57593|-73.99113
+Woodside Ave & 78 St|2023-11-06|40.74368|-73.88710
+Columbia St at Stanton St neckdown|2023-11-16|40.71867|-73.97942
+Rockaway Beach Blvd & Beach 67th St|2023-11-17|40.59072|-73.79594
+Amsterdam and Columbus Ave Green Wave Concrete Islands|2023-12-06|40.78133|-73.97780
+Northern Blvd at 161st St/162nd St, Crocheron Ave|2023-12-06|40.76213|-73.80374
+71 Ave & Kessel St|2023-12-12|40.71330|-73.84912
+Myrtle Ave & N Portland Ave|2023-12-28|40.69336|-73.97585
+108th St and Otis Ave|2024-04-08|40.74110|-73.85381
+Northern Blvd, 161 St, Crocheron Ave, 162 St Markings|2024-05-02|40.76242|-73.80407
+Gothic Dr & 168 St|2024-05-09|40.71355|-73.79650
+Hillside Ave & 252 St|2024-05-28|40.73576|-73.71564
+E 37th St & Ave K|2024-06-01|40.62513|-73.93980
+35th Ave & 73rd St|2024-06-03|40.75091|-73.89305
+Belmont Ave & Pennsylvania Ave|2024-06-10|40.67063|-73.89554
+Briggs Ave & E 194 St|2024-06-25|40.86502|-73.89276
+Seagirt Blvd, Beach 31 St to Beach 20 St|2024-06-26|40.59549|-73.75834
+Eastern Pkwy Phase V|2024-07-08|40.66917|-73.93851
+Fountain Ave Green Wave Concrete Islands|2024-07-09|40.66802|-73.87281
+Melrose Ave & E 151st St|2024-07-12|40.81751|-73.91712
+Northern Blvd, 223rd St to Little Neck Pkwy|2024-07-15|40.76495|-73.74736
+Northern Blvd & Murray St|2024-07-18|40.76506|-73.81292
+Gun Hill Rd Better Buses (2024 Concrete Follow-Up)|2024-08-08|40.86729|-73.84013
+E 35 St & Church Ave|2024-08-12|40.65106|-73.94477
+42nd St & 16th Ave|2024-08-13|40.63496|-73.98143
+7 Ave & 57 St|2024-08-29|40.63852|-74.00999
+Wythe Ave & Rutledge St|2024-08-29|40.70023|-73.95987
+Vanderbilt Ave & Osgood Ave|2024-09-05|40.61779|-74.08110
+Dyckman St Green Wave Concrete Islands|2024-09-09|40.86355|-73.92600
+New Utrecht Ave & 54 St|2024-09-19|40.63231|-73.99516
+Little Neck Pkwy and Nassau Blvd|2024-09-19|40.76543|-73.72459
+E Fordham Rd and E 188th St to Morris Ave|2024-09-24|40.86223|-73.89968
+21 Ave & 31 St|2024-09-25|40.77796|-73.90847
+Broadway and Lorimer Street|2024-09-27|40.70401|-73.94801
+E 187 St & Cambreleng Ave|2024-09-27|40.85450|-73.88542
+Richmond Rd & Old Town Rd|2024-10-02|40.59702|-74.09338
+Corson Ave and Victory Blvd|2024-10-18|40.63821|-74.07925
+E 169th St and Rev James A Polite/Lyman Pl|2024-10-28|40.82876|-73.89640
+Park Ave and E 149th St|2024-10-30|40.81801|-73.92518
+Forest Ave & Harbor Rd|2024-11-06|40.62653|-74.16050
+Belmont Avenue Public Spaces|2024-11-15|40.66860|-73.90918
+Hillside Ave & 130 St|2024-11-15|40.70366|-73.82246
+Flatbush Avenue Queue Jumps|2024-11-20|40.65637|-73.96032
+Crescent St Green Wave Concrete Islands|2024-11-21|40.75996|-73.93174
+Jamaica Ave Median Tips 2024|2024-11-22|40.71447|-73.75181
+3 Ave & Dean St|2024-11-29|40.68405|-73.98156
+Spofford Ave, Longwood Ave to Hunts Point Ave|2024-12-09|40.81415|-73.88816
+Kent Ave Phase I|2024-12-31|40.71262|-73.96746
+Broadway and Park Ave|2025-01-28|40.69885|-73.93857
+Monitor St & Driggs Ave|2025-02-13|40.72327|-73.94222
+Coney Island Ave, Ave C, Dorchester Rd and Ditmas Ave|2025-03-19|40.63844|-73.96855
+Queens Plaza North Bike & Ped Improvements|2025-05-02|40.75025|-73.93863
+Shore Rd and Oliver St|2025-05-06|40.61915|-74.03997
+31 St and 37 Ave|2025-05-12|40.75497|-73.93106
+Flatbush Ave and Ave T|2025-06-09|40.61150|-73.92431
+19th St and 10th Ave|2025-06-12|40.65583|-73.98122
+Lenox Ave and W 145 St|2025-06-24|40.82044|-73.93623
+N Conduit Ave, 225th St and 143rd Ave|2025-06-27|40.66645|-73.75123
+Belmont Avenue Crosswalks|2025-06-27|40.66860|-73.90918
+E 48 St & Ave D|2025-07-07|40.64202|-73.93129
+Amsterdam Ave and 181 St|2025-07-07|40.84700|-73.93171
+Edgecombe Ave at W 166 St, W 167 St|2025-07-14|40.83796|-73.93631
+Ocean View Ave & Ocean Pkwy|2025-07-18|40.57840|-73.96776
+E 7th St & Church Ave|2025-07-24|40.64545|-73.97310
+Fulton Ave & Claremont Pkwy|2025-08-01|40.83765|-73.89997
+249 St & Hillside Ave|2025-08-04|40.73518|-73.71835
+2nd Ave Concrete follow up|2025-08-27|40.73837|-73.98055
+Fairview Pl & Church Ave|2025-09-08|40.65086|-73.94859
+6th Ave, W Broadway to Prince St|2025-10-16|40.72450|-74.00424
+12 St and 44th Ave|2025-10-17|40.75012|-73.94860
+W 28th St & 10th Ave|2025-10-18|40.75083|-74.00188
+Booth St and 68th Avenue|2025-10-22|40.72459|-73.85156
+Grant St & Van Duzer St|2025-10-29|40.63346|-74.07654
+Highland Ave & 164th St|2025-10-29|40.71025|-73.79986
+Foch Blvd & Sutphin Blvd|2025-10-31|40.68048|-73.79209
+87th St & 32nd Ave|2025-11-06|40.75817|-73.88110
+59th Ave & Main St|2025-11-07|40.74387|-73.82568
+TSQ Pavers 2025|2025-11-12|40.75857|-73.98505
+149th St & 41st Ave|2025-11-12|40.76207|-73.81588
+Beach 40th St & Beach Channel Dr|2025-11-14|40.59582|-73.77233
+89 St & 37 Ave|2025-11-14|40.75043|-73.87780
+Lafayette Ave at Olmstead Ave|2025-11-21|40.82285|-73.85208
+White Plains Road and Waring Ave|2025-11-26|40.86135|-73.86749
+College Point Blvd, Fowler Ave, Blossom Ave|2025-12-01|40.75170|-73.83229
+Atlantic Ave + Fulton St Safety Improvements|2025-12-02|40.68122|-73.96226
+Hamilton Ave and Court St|2025-12-02|40.67399|-73.99992
+Paulding Ave & E Gun Hill Rd|2025-12-04|40.87470|-73.85803
+31st Rd and Union Street|2025-12-09|40.77064|-73.82657
+Fountain Ave Phase II|2025-12-24|40.66514|-73.87066
+E Houston St Concrete Islands|2025-12-31|40.72109|-73.98256
+Fordham Road, Aqueduct Ave Crossing|2026-01-14|40.86274|-73.90405
+Queens Blvd Concrete Islands, 43 St to 35 St|2026-01-15|40.74411|-73.92539
+TSQ Pavers 2026|2026-03-13|40.75762|-73.98568
+171 St & Jamaica Ave|2026-04-17|40.70747|-73.78869
+Van Wyck Service Rd (SB) and 111th Av/Lincoln St|2026-05-29|40.68454|-73.80709
+E 91 St & Rutland Rd|2026-06-05|40.66145|-73.92828
+Rutland Rd & New York Ave|2026-07-15|40.65959|-73.94760
+E Tremont at Whittemore|2026-07-16|40.83527|-73.83224
+169th Street/E.L. Grant Hwy, New Crossing|2026-07-20|40.83889|-73.92164
+Eagle Ave & Westchester Ave|2026-07-24|40.81598|-73.91101
+Hillside Av and 268th St|2026-08-10|40.73881|-73.70095
+Carpenter Ave & Nereid Ave|2026-08-24|40.89950|-73.85700
+Ryer Ave & E Burnside Ave|2026-10-01|40.85082|-73.90146
+Flatbush Avenue Extension and Concord Street|2026-10-02|40.69763|-73.98533
+Neptune Ave, E 12 St, Guider Ave, Cass Pl|2026-10-05|40.58286|-73.95672
+Raymond Pl & Forest Ave|2026-10-15|40.62721|-74.12425
+69th St & Northern Blvd|2026-10-16|40.75428|-73.89750
+63rd Ave & Woodhaven Blvd|2026-10-17|40.72448|-73.86920
+Herkimer St & Troy Ave|2026-10-20|40.67888|-73.93560
+93rd St & 101st Ave|2026-10-20|40.68379|-73.84766
+122nd St & Liberty Ave|2026-10-20|40.68723|-73.82162
+Maurice Ave and 56th Ave|2026-10-26|40.72545|-73.90972
