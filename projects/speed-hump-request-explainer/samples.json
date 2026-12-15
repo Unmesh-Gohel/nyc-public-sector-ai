@@ -1,0 +1,18 @@
+{
+ "_note": "Real denied requests from SRTS (9n6h-pt9g), pulled Dec 15, 2026. Street blocks and request codes only. The dataset has no requester names.",
+ "query": "$select=projectcode,borough,cb,onstreet,fromstreet,tostreet,requestdate,projectstatus,denialreason&$where=requestdate>='2025-06-01' AND projectstatus in(<denied statuses>)&$order=requestdate DESC",
+ "requests": [
+  {"projectcode": "SR-20261214-42705", "borough": "Bronx", "cb": "212", "onstreet": "MATTHEWS AVENUE", "requestdate": "2026-12-12", "projectstatus": "Planning proposal - Not Feasible",
+   "blocks": [["ADEE AVENUE", "BURKE AVENUE", "Does not qualify; Radar speeds BELOW criteria of 30.0 mph at 85%"]]},
+  {"projectcode": "SR-20261019-42427", "borough": "Queens", "cb": "407", "onstreet": "150 STREET", "requestdate": "2026-10-18", "projectstatus": "Accept planning proposal of Not Feasible, Closed",
+   "blocks": [["24 ROAD", "25 AVENUE", "Speed Reducer (Hump or Cushion) denied for not being 1000' clear of speed camera"], ["25 AVENUE", "25 DRIVE", "Speed Cushion denied for not being 1000' clear of a speed camera"], ["25 DRIVE", "26 AVENUE", "Speed Reducer (Hump or Cushion) denied for not being 1000' clear of speed camera"], ["26 AVENUE", "27 AVENUE", "Speed Reducer (Hump or Cushion) denied for not being 1000' clear of speed camera"], ["27 AVENUE", "28 AVENUE", "Speed Reducer (Hump or Cushion) denied for not being 1000' clear of speed camera"], ["28 AVENUE", "29 AVENUE", "Speed Reducer (Hump or Cushion) denied for not being 1000' clear of speed camera"]]},
+  {"projectcode": "SR-20261104-42531", "borough": "Queens", "cb": "412", "onstreet": "140 AVENUE", "requestdate": "2026-10-29", "projectstatus": "Accept planning proposal of Not Feasible, Closed",
+   "blocks": [["183 STREET", "BEDELL STREET", "street too short"], ["SOUTHGATE STREET", "SOUTHGATE PLAZA", "street too short"], ["182 STREET", "182 STREET", "street too short"], ["EDGEWOOD AVENUE", "LIRR ATLANTIC LINE", "street too short"], ["SOUTHGATE PLAZA", "COOMBS STREET", "street too short"]]},
+  {"projectcode": "SR-20260915-42227", "borough": "Queens", "cb": "410", "onstreet": "99 STREET", "requestdate": "2026-09-10", "projectstatus": "Planning denied Pre-inspection, Closed",
+   "blocks": [["160 AVENUE", "161 AVENUE", "Speed Cushion Denied Due To Failure By KSI."]]},
+  {"projectcode": "SR-20260824-42062", "borough": "Brooklyn", "cb": "316", "onstreet": "SARATOGA AVENUE", "requestdate": "2026-08-20", "projectstatus": "Accept planning proposal of Not Feasible, Closed",
+   "blocks": [["PACIFIC STREET", "DEAN STREET", "multi-lane roadway"]]},
+  {"projectcode": "SR-20260925-42295", "borough": "Queens", "cb": "409", "onstreet": "91 AVENUE", "requestdate": "2026-09-20", "projectstatus": "Accept planning proposal of Not Feasible, Closed",
+   "blocks": [["79 STREET", "80 STREET", "Speed Hump has already been installed at the location."], ["80 STREET", "81 STREET", "other"], ["81 STREET", "82 STREET", "other"], ["82 STREET", "84 STREET", "other"], ["84 STREET", "85 STREET", "Block is outside requested study parameter limits."]]}
+ ]
+}

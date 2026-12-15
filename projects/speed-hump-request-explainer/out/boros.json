@@ -1,0 +1,56 @@
+{
+ "rows": [
+  {
+   "borough": "Staten Island",
+   "requests": 598,
+   "no": 419,
+   "yes": 57,
+   "open": 119,
+   "yes_rate": 12.0
+  },
+  {
+   "borough": "Queens",
+   "requests": 1129,
+   "no": 1012,
+   "yes": 43,
+   "open": 70,
+   "yes_rate": 4.1
+  },
+  {
+   "borough": "Bronx",
+   "requests": 273,
+   "no": 254,
+   "yes": 8,
+   "open": 10,
+   "yes_rate": 3.1
+  },
+  {
+   "borough": "Brooklyn",
+   "requests": 888,
+   "no": 833,
+   "yes": 26,
+   "open": 22,
+   "yes_rate": 3.0
+  },
+  {
+   "borough": "Manhattan",
+   "requests": 106,
+   "no": 102,
+   "yes": 2,
+   "open": 1,
+   "yes_rate": 1.9
+  }
+ ],
+ "meta": [
+  {
+   "label": "build.py",
+   "value": "\"\"\"Speed Hump Request Explainer: what DOT decides on resident speed hump requests, and why, in plain words.\n\nUnit = one request (distinct projectcode). One request can cover many blocks, and SRTS keeps one row per block,\nso block counts (5,482 rows) are higher than request counts (2,994). Window: requests made Jan 1, 2025 to Dec 13, 2026.\nInputs are saved SoQL results from SRTS (9n6h-pt9g), see inputs.json. Runs offline.\n\"\"\"\nimport json, pathlib, sys\nH = pathlib.Path(__file__).parent\nsys.path[:0] = [str(H), str(H.parent)]\nfrom common import NAMES, BORO\nimport explainer\n\nI = json.loads((H / \"inputs.json\").read_text())\nS = json.loads((H / \"samples.json\").read_text())\nSRC = (H / \"build.py\").read_text()\nmeta = [{\"label\": \"build.py\", \"value\": SRC, \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": f\"{I['dataset_name']} ({I['dataset']}), requests made {I['window']['from']} to {I['window']['to']}, pulled {I['pulled']}.\"}]\ngroup_of = {s: g for g, l in I[\"groups\"].items() for s in l}\npct = lambda a, b: None if not b else round(a / b * 100, 1)\nout = lambda name, rows: (H / \"out\" / name).write_text(json.dumps({\"rows\": rows, \"meta\": meta}, indent=1))\n\n# 1. Outcomes\ntot = I[\"totals\"][\"requests\"]\noc = {g: sum(I[\"status\"][s] for s in l) for g, l in I[\"groups\"].items()}\nassert sum(oc.values()) == tot\ndecided = oc[\"No\"] + oc[\"Yes\"]\nout(\"outcomes.json\", [{\"outcome\": g, \"requests\": n, \"share\": pct(n, tot), \"share_of_decided\": pct(n, decided) if g in (\"No\", \"Yes\") else None} for g, n in oc.items()])\n\n# 2. Denial reasons, grouped into plain reasons. A request can carry more than one reason, so shares can add past 100.\nagg = {}\nfor code, p, n in I[\"reasons\"]:\n    r = explainer.reason(code)\n    a = agg.setdefault(r[\"key\"], {\"key\": r[\"key\"], \"reason\": r[\"title\"], \"requests\": 0, \"blocks\": 0, \"send\": r[\"send\"],\n                                  \"reply\": r[\"reply\"], \"next\": r[\"next\"], \"rule\": r[\"rule\"], \"dot_codes\": []})\n    a[\"requests\"] += p; a[\"blocks\"] += n; a[\"dot_codes\"].append(code or \"(blank)\")\nrs = sorted(agg.values(), key=lambda a: -a[\"requests\"])\nfor a in rs:\n    a[\"share\"] = pct(a[\"requests\"], oc[\"No\"])\n    a[\"dot_codes\"] = \" | \".join(a[\"dot_codes\"])\nout(\"reasons.json\", rs)\n\n# 3. Boroughs\nbo = {}\nfor b, s, p in I[\"borough\"]:\n    d = bo.setdefault(b, {\"borough\": b, \"requests\": 0, \"No\": 0, \"Yes\": 0, \"Still open\": 0, \"Closed another way\": 0})\n    d[\"requests\"] += p; d[group_of[s]] += p\nbrows = [{\"borough\": d[\"borough\"], \"requests\": d[\"requests\"], \"no\": d[\"No\"], \"yes\": d[\"Yes\"], \"open\": d[\"Still open\"],\n          \"yes_rate\": pct(d[\"Yes\"], d[\"No\"] + d[\"Yes\"])} for d in bo.values()]\nout(\"boros.json\", sorted(brows, key=lambda r: -r[\"yes_rate\"]))\n\n# 4. Community districts. Codes outside the 59 districts (parks, airports) are left out.\ndrows = []\nfor cb, n in I[\"cb_all\"].items():\n    if cb not in NAMES:\n        continue\n    y, no = I[\"cb_yes\"].get(cb, 0), I[\"cb_no\"].get(cb, 0)\n    drows.append({\"cd\": cb, \"district\": NAMES[cb], \"borough\": BORO[cb[0]], \"requests\": n, \"no\": no, \"yes\": y,\n                  \"yes_rate\": pct(y, y + no), \"small_sample\": (y + no) < 20})\nout(\"districts.json\", sorted(drows, key=lambda r: (-r[\"requests\"])))\n\n# 5. Requests per month (December 2026 is partial and left out)\nout(\"monthly.json\", [{\"month\": m, \"requests\": n} for m, n in I[\"monthly\"] if m < \"2026-12\"])\n\n# 6. Plain replies for real denied requests, built by rules (no AI)\nex = []\nfor q in S[\"requests\"]:\n    L = explainer.letter(q)\n    ex.append({\"projectcode\": q[\"projectcode\"], \"street\": explainer.title(q[\"onstreet\"]), \"borough\": q[\"borough\"], \"blocks\": len(q[\"blocks\"]),\n               \"dot_codes\": \" | \".join(sorted({c or \"(blank)\" for _, _, c in q[\"blocks\"]})), \"reasons\": \" | \".join(L[\"reasons\"]),\n               \"status\": L[\"status\"], \"letter\": L[\"text\"], \"held\": \" \".join(h[\"next\"] for h in L[\"held\"])})\nout(\"examples.json\", ex)\n\nready = sum(a[\"requests\"] for a in rs if a[\"send\"] == \"ready\")\nprint(f\"requests {tot}, no {oc['No']}, yes {oc['Yes']}, yes rate {pct(oc['Yes'], decided)}%, top reason {rs[0]['reason']} {rs[0]['share']}%, \"\n      f\"held no-reason {agg['no_reason']['requests']} ({agg['no_reason']['share']}%)\")\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "DOT Speed Reducer Tracking System (SRTS) (9n6h-pt9g), requests made 2025-01-01 to 2026-12-13, pulled 2026-12-15."
+  }
+ ]
+}

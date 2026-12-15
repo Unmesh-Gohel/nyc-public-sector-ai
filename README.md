@@ -1,6 +1,6 @@
 # NYC Public Sector AI Portfolio
 
-Seven projects built on NYC Open Data, by Unmesh Gohel. Each one asks a real question a city agency cares about, answers it with public data, and shows where AI can save staff time or help residents, with clear guardrails.
+Projects built on NYC Open Data, by Unmesh Gohel. Each one asks a real question a city agency cares about, answers it with public data, and shows where AI can save staff time or help residents, with clear guardrails.
 
 | Project | What it does | Live |
 |---|---|---|
@@ -11,6 +11,7 @@ Seven projects built on NYC Open Data, by Unmesh Gohel. Each one asks a real que
 | [Restaurant Inspection Prioritizer](projects/restaurant-inspection-prioritizer) | Shows where C grades cluster and proposes an open scoring rule to inspect the riskiest kitchens first. | [Dashboard](https://claude.ai/artifact/VJNQBYmngBizBqdpjjPVg7) |
 | [Consumer Complaint Spike Finder](projects/consumer-complaint-spike-finder) | Flags business types whose share of consumer complaints suddenly jumps, and explains why. | [Dashboard](https://claude.ai/artifact/RLE6cVoCipQUSKg2zvU5SX) |
 | [Small Business Pulse](projects/small-business-pulse) | Tracks new business licenses as a monthly pulse, and separates real growth from new rules. | [Dashboard](https://claude.ai/artifact/JrDyBPwwnKjDND6FQuex1Y) |
+| [Speed Hump Request Explainer](projects/speed-hump-request-explainer) | Shows why DOT says no to most speed hump requests, and turns each coded reason into a plain reply for residents. | [Dashboard](https://claude.ai/artifact/7P9E9uQE8BmeEcHNqz4DuJ) |
 
 ## How it is built
 - `projects/<name>/` holds the saved query results (`inputs.json` and friends), a `build.py`, and the `out/` files each dashboard reads. Each output file carries the code that made it.
@@ -47,6 +48,7 @@ One Jupyter notebook per project in [`notebooks/`](notebooks/). Each one explain
 | 07 | [Small Business Pulse](notebooks/07_small_business_pulse.ipynb) |
 | 08 | [Precinct Gap Finder](notebooks/08_precinct_gap_finder.ipynb) (code in its own repo, `nyc-precinct-gap-finder`; set `PGF_PATH` or clone it next to this repo) |
 | 09 | [FDNY Gap Finder](notebooks/09_fdny_gap_finder.ipynb) (code in its own repo, `nyc-fdny-gap-finder`; set `FGF_PATH` or clone it next to this repo) |
+| 10 | [Speed Hump Request Explainer](notebooks/10_speed_hump_request_explainer.ipynb) |
 
 ```
 pip install -e .[dev,notebooks]
